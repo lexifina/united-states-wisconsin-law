@@ -1,0 +1,3 @@
+# 1-08. Exemption from Levy and Sale.
+
+All property, real and personal, now or at any time hereafter belonging to said city, shall be exempt from levy and sale under or by virtue of any execution; provided, that any such property, real or personal, shall be subject to levy and sale by virtue of any execution issued on a judgment for the purchase money thereof. Nor shall any real or personal property of any inhabitant of said city, or of any individual or corporation, be levied on and sold by virtue of any execution issued to satisfy or collect any debt, obligation or contract of said city. (S. 9, Subch. 20, Ch. 184, L. 1874; S. 22, Ch. Ord. 323, File #62-2554-d, Oct. 21, 1966.)
