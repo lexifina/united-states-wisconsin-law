@@ -1,0 +1,3 @@
+# 12-07. Annual Report to Council on Necessary Sewers.
+
+On or before March 1 in each year, the commissioner of public works shall report to the common council the sewers necessary, in his judgment, to be built during the current year. Such report shall be advisory only, and no sewers shall be constructed except upon the passage of a proper resolution by the common council. Where such resolution provides for special assessments, notice and hearing shall be as prescribed by law. Resolutions approving sewer construction shall be considered and disposed of in the same manner as provided in the case of ordinances and resolutions creating a charge or liability against the city. (S. 12-07 rc. Ch. Ord. 244, File #58-1729-a, Sept. 16, 1958.)
