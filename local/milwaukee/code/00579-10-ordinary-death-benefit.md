@@ -1,0 +1,15 @@
+# 10. ORDINARY DEATH BENEFIT.
+
+a. Beneficiary. Upon the receipt of proper proofs of death of a member in active service which is not the result of an accident in the actual performance of duty as defined in sub. 5, his or her accumulated contributions shall be paid to such person, or such trustee, if any, as he or she has nominated by written designation duly executed and filed with the board prior to his or her death, otherwise to his or her estate, and if such member has completed one or more years of creditable service there shall be paid in addition a lump sum benefit of 1/2 the final average salary of such deceased member. Such person designated by the member may elect to receive the amount payable as follows:
+
+a-1. A single lump sum payment; or
+
+a-2. Monthly payments in equal installments until the principal amount and interest have been exhausted; or
+
+a-3. An allowance payable in equal monthly installments, the amount of such allowance to be the actuarial equivalent of the benefits otherwise payable at the time of the member’s death on the basis of the age of the beneficiary at that time; provided that the monthly payments be no less than $25 per month.
+
+b. Death of Beneficiary. Should a beneficiary who elected payments under par. a-2 or 3 die before receiving allowance payments equal in total to the lump sum amount otherwise payable under par. a-1, the balance, if any, shall be paid to such person whom the beneficiary shall nominate by written designation duly acknowledged and filed with the board.
+
+c. Death While on Leave. Any member who dies while on a leave of absence which was granted or extended for a period of more than 3 months and which leave of absence was taken for any reason other than sickness, military service, lay-off between seasons, lack of work, lack of funds, or for educational purposes, the leave for which is not more than one year, shall not be considered in active service and no ordinary death benefit shall be payable to his beneficiary or to his estate.
+
+d. Death Prior to Retirement. In the event a policeman or general city employee who applies for an ordinary disability retirement allowance under sub. 2 or a duty disability retirement allowance under sub. 3 on or after January 1, 1985, or a fireman who applies for ordinary disability retirement allowance under sub. 2 or a duty disability retirement allowance under sub. 3 on or after March 1, 1985, dies prior to retirement with benefits payable to a surviving spouse or other beneficiary under sub. 2-d or sub. 3-e, the member shall not be considered in active service, and no ordinary death benefits shall be payable to his or her beneficiary or to his or her estate. (Sub. 4 am. Ch. Ord. 382, File #71-2300, Mar. 21, 1972. Sub. 4 m. to sub. 10, Ch. Ord. 417, File #74-365, Feb. 11, 1975. Sub. 10-b am. Ch. Ord. 467, File #78-825, Oct. 3, 1978 Sub. 10-d cr. Cr. Ord. 554, File #85-845, Oct. 1, 1985; eff. Dec. 15, 1985. Sub. 10-a-0 am. File #020474, July 16, 2002; eff. Oct. 1, 2002.)
