@@ -1,0 +1,8 @@
+# 19-16. Personal Property Taxes Payable in Installments.
+
+At the option of the taxpayer, personal property taxes may be paid in 10 equal installments, each of which shall be paid on or before the last day of each month during the months of January through October, provided that on or before January 31 of the year during which the tax becomes due, the full amount of all personal property taxes for all purposes except city purposes shall have been paid to the city treasurer in full. If one installment only is not paid on the due date it shall not be deemed delinquent or to render the unpaid balance delinquent, but such installment shall be collected together with the interest thereon at the rate of one percent per month, or fraction thereof, from the day following the due date. If a 2nd installment is not paid on the due date the city treasurer shall declare the unpaid balance delinquent and such personal property taxes shall be collected together with interest at the rate of one percent per month, or fraction thereof, from February 1 preceding. To qualify for the installment plan, total city personal property taxes must be or exceed $100 and the taxpayer must exercise his or her option by making the first installment payment on or before
+
+---
+
+-120-
+January 31 of the year in which the taxes became due. The taxpayer shall not be deemed to have elected the installment plan unless the taxpayer shall have paid at least 90% of the first installment on or before January 31 of the year in which the taxes become due. (HISTORY: Section 19-16 am. File #891304, Oct. 31, 1989; eff. Jan. 20, 1990. 19-16 am. File #911483, Nov. 20, 1991; eff. Feb. 8, 1992.)
