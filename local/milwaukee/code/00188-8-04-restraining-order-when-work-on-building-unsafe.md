@@ -1,0 +1,7 @@
+# 8-04. Restraining Order When Work on Building Unsafe.
+
+When in the opinion of the commissioner of building inspection the erection or construction of any building within the city limits of any such city or the making of alterations or repairs upon any building within the city limits of any such city is being done in a reckless, careless or unsafe manner, or in violation of the provisions of any law or of ordinances of such city relating thereto, he may make application upon his verified complaint to any court of record of civil jurisdiction in the county in which such city is situated for an order restraining the person or persons constructing, erecting or repairing such building or buildings, and upon such application the court may issue such order restraining such person or persons from erecting, constructing or repairing such building or buildings until sufficient cause shall be shown for the dissolution of such restraining order. Such restraining order may be dissolved upon sufficient cause being shown, or upon the certificate in writing of the said commissioner of building inspection that the person or persons restrained therein and thereby have agreed to construct or erect such buildings or to make such alterations or repairs according to law and in conformity with the directions of the said commissioner of building inspection. No cost shall be taxed against such city of the first class in any event upon the dissolution of any such restraining order.
+
+(HISTORY: S. 5, Ch. 570, L. 1919.
+
+8-04 am. Ch. Ord. 498, File #79-1280, Jan. 20, 1981.)
