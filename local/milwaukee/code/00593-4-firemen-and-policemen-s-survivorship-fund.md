@@ -1,0 +1,3 @@
+# 4. FIREMEN AND POLICEMEN’S SURVIVORSHIP FUND.
+
+The firemen and policemen’s survivorship fund shall be the fund in which shall be accumulated all reserves from contributions by members and the city for the payment of survivorship benefits for members, retired members survivors and beneficiaries who are not participants in the combined fund as provided for in this act. The funds for firemen and policemen’s survivorship benefits may be invested as provided in s. 36-09. Effective January 1, 2000 the firemen and policemen’s survivorship fund shall no longer be in existence for firemen and policemen and firemen and policemen retired on a disability allowance who participate in the combined fund. (Sub. 4 am. File #991585, April 11, 2000; eff. Jan. 19, 2001.)
