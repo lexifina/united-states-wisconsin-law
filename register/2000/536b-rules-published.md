@@ -1,0 +1,347 @@
+# rules_published (Register 536B)
+
+Skip navigation
+
+- Home
+
+- Documents
+
+- Senate
+
+- Assembly
+
+- Committees
+
+- Service Agencies
+
+- Docs
+
+- Options
+
+- Help
+
+- 2025 Biennium
+
+- Statutes
+
+- Admin. Rules
+
+- Indices
+
+- Miscellaneous
+
+- Archives
+
+- Home
+
+- Bill, Rule, and Appointment Histories
+
+- Senators
+
+- Representatives
+
+- Committees
+
+- Text of Introduced Proposals
+
+- Amendment Text
+
+- Acts
+
+- Veto Messages
+
+- Enrolled Bills
+
+- Votes
+
+- Assembly and Senate Floor Calendars
+
+- Schedule of Committee Activities
+
+- Assembly and Senate Journals
+
+- Committee Records (ROCPs)
+
+- Legislative Rules
+
+- All Session-Related Documents
+
+- Subject Index to Acts
+
+- Subject Index to Legislation
+
+- Subject Index to Journals
+
+- Author Index to Legislation
+
+- Subject Index to Clearinghouse Rules
+
+- Miscellaneous Budget Documents
+
+- Executive Orders
+
+- Rulings of the Chair
+
+- Wisconsin Supreme Court Rules
+
+- Opinions of the Attorney General
+
+- Town Law Forms
+
+- Law
+
+- Districts
+
+- Session
+
+- Drafting Files
+
+- Feeds
+
+- Preferences
+
+- Show tree
+
+- Hide tree
+
+- Feedback
+
+- Help
+
+- Home
+
+- Senate Home
+
+- Senators
+
+- Committees
+
+- Session
+
+- Chief Clerk
+
+- Sergeant at Arms
+
+- Civics Education
+
+- Human Resources
+
+- Assembly Home
+
+- Representatives
+
+- Committees
+
+- Session
+
+- Chief Clerk
+
+- Sergeant at Arms
+
+- Human Resources
+
+- Schedule
+
+- Joint
+
+- Senate
+
+- Assembly
+
+- Study
+
+- Legislative Audit Bureau
+
+- Legislative Council
+
+- Legislative Fiscal Bureau
+
+- Legislative Human Resources Office
+
+- Legislative Reference Bureau
+
+- Legislative Technology Services Bureau
+
+- Menu
+
+- » Administrative Rules Related
+
+- » Administrative Register
+
+- » 2000
+
+- » 536B
+
+- » Register
+
+Up
+
+Up
+
+Preside_A31
+
+Notice of Submission of Proposed Rules to the Presiding Officer of each House of the Legislature, Under S. 227.19, Stats.
+
+Please check the Bulletin of Proceedings for further information on a particular rule.
+
+Administration ( CR 00-80 ):
+
+Ch. Adm 43 - Relating to non-municipal electric utility public benefits fees.
+
+Administration ( CR 00-81 ):
+
+Ch. Adm 44 - Relating to energy conservation and efficiency and renewable resource programs.
+
+Administration ( CR 00-82 ):
+
+Ch. Adm 45 - Relating to low-income assistance public benefits.
+
+Regulation and Licensing ( CR 00-97 ):
+
+S. RL 86.01 (6) and ch. RL 87, Appendix I - Relating to the Uniform Standards of Professional Appraisal Practice (USPAP).
+
+Filed_A31
+
+Administrative Rules Filed With The Revisor Of Statutes Bureau
+
+The following administrative rules have been filed with the Revisor of Statutes Bureau and are in the process of being published. The date assigned to each rule is the projected effective date. It is possible that the publication of these rules could be delayed. Contact the Revisor of Statutes Bureau at (608) 266-7275 for updated information on the effective dates for the listed rules.
+
+Commerce ( CR 00-38 ):
+
+An order repealing and recreating ch. Comm 43, relating to anhydrous ammonia.
+
+Effective 10-01-00.
+
+Workforce Development ( CR 99-163 ):
+
+An order affecting chs. DWD 100 to 102, 110, 111, 126 to 129, 132, 135, 140 and 149, relating to a limited waiver of the work search requirement, ability to work and availability for work, and various minor changes relating to unemployment insurance.
+
+Effective 10-01-00.
+
+RulesPublish_A31
+
+rules_published Rules Published In This Wis. Adm. Register
+
+The following administrative rule orders have been adopted and published in the August 31, 2000 Wisconsin Administrative Register . Copies of these rules are sent to subscribers of the complete Wisconsin Administrative Code , and also to the subscribers of the specific affected Code.
+
+For subscription information, contact Document Sales at (608) 266-3358.
+
+Arts Board ( CR 00-63 ):
+
+An order amending s. AB 2.09 (5), relating to the distribution of arts challenge initiative incentive grant funds.
+
+Effective 9-01-00.
+
+Employe Trust Funds ( CR 97-72 ):
+
+An order affecting s. ETF 20.02, relating to rehired annuitants.
+
+Effective 09-01-00.
+
+Health and Family Services ( CR 00-1 ):
+
+An order affecting chs. HFS 82, 83, 88, 124 and 131 to 134, relating to non-expiring licenses and certification and a required annual or biennial report for certified adult family homes, licensed adult family homes, community-based residential facilities (CBRFs), hospice programs, nursing homes, home health agencies and facilities for the developmentally disabled (FDDs) and a required annual report for hospitals.
+
+Effective 09-01-00.
+
+Health and Family Services ( CR 00-52 ):
+
+An order repealing and recreating ch. HFS 12, relating to uniform procedures for caregiver background checks.
+
+Effective 09-01-00.
+
+Insurance, Commissioner of ( CR 00-61 ):
+
+An order affecting ss. Ins 17.01 (3) and 17.28 (6) and (6a), relating to annual patients compensation fund and mediation fund fees for the fiscal year beginning July 1, 2000.
+
+Effective 09-01-00.
+
+Natural Resources ( CR 99-109 ):
+
+An order affecting ch. NR 300 and ss. NR 216.45, 400.02, 405.15, 406.08, 408.09 and 411.07, relating to the fee refund or “permit guarantee" program required by s. 299.05, Stats.
+
+Effective 09-01-00.
+
+Revenue ( CR 00-23 ):
+
+An order creating s. Tax 2.32, relating to defining “gross receipts" for the recycling surcharge.
+
+Effective 09-01-00.
+
+Technical College System Board ( CR 00-44 ):
+
+An order creating ch. TCS 16, relating to grants for students.
+
+Effective 09-01-00.
+
+Transportation ( CR 00-57 ):
+
+An order affecting chs. Trans 101 to 104 and s. Trans 117.03 (3) (j), relating to the demerit point system and graduated driver license (GDL) restriction extensions.
+
+Effective 09-01-00.
+
+Transportation ( CR 00-68 ):
+
+An order amending s. Trans 131.03 (2) (b), relating to emission tests.
+
+Effective 09-01-00.
+
+Transportation ( CR 00-69 ):
+
+An order amending ss. Trans 325.02 and 326.01 and repealing ch. Trans 328, relating to motor carrier safety regulations.
+
+Effective 09-01-00.
+
+Transportation ( CR 00-77 ):
+
+An order amending s. Trans 276.07 (4), relating to allowing the operation of “double bottoms" and certain other vehicles on certain specified highways.
+
+Effective 09-01-00.
+
+Transportation ( CR 00-85 ):
+
+An order affecting ss. Trans 142.01, 142.02 and 142.07, relating to recreational vehicle (RV) dealer trade practices, facilities and records.
+
+Effective 09-01-00.
+
+SectionsAffect_A31
+
+Sections Affected by Rule Revisions and Corrections
+
+The following administrative rule revisions and corrections have taken place in August 2000, and will be effective as indicated in the history note for each particular section. For additional information, contact the Revisor of Statutes Bureau at (608) 266-7275.
+
+REVISIONS
+
+Arts Board:
+
+Ch. AB 2
+
+S. AB 2.09 (5)
+
+Employe Trust Funds:
+
+Ch. ETF 20
+
+S. ETF 20.02 (1), (2), (3) (a) and (b), (4) and (5)
+
+Down
+
+Down
+
+/code/register/2000/536b/register true register /code/register/2000/536b/register/_847 register/536/B/rules_published register/536/B/rules_published section true
+
+- Menu
+
+- » Administrative Rules Related
+
+- » Administrative Register
+
+- » 2000
+
+- » 536B
+
+- » Register
+
+× Details for PDF view Link (Permanent link) Bookmark this location View toggle Go to top of document Search in this chapter Search in this section Search in this agency Search in this chapter group Search in this chapter Search in this section Cross references for section Acts affecting this section References to this 1970 Statutes Annotations Appellate Court Citations Administrative Code Index Reference lines Clear highlighting
+
+Links to Admin. Code and Statutes in this Register are to current versions, which may not be the version that was referred to in the original published document.
