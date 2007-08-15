@@ -1,0 +1,3 @@
+# 6-31. Prior Rights and Obligations Preserved.
+
+This chapter shall not invalidate any act done, obligation or contract made or incurred by the city or in its behalf by any officer or duly authorized emergency management or homeland security organization, committee or agency pursuant to the authorization of any ordinance or resolution existing prior to August 15, 2007, nor shall this chapter divest the city, any committee, agency, or officer thereof of any rights of property, contracts or any other rights or of any liability or obligation which may have been created or accrued prior to the effective date of this chapter.
