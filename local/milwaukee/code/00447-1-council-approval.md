@@ -1,0 +1,3 @@
+# 1. COUNCIL APPROVAL.
+
+In all cities of the first class in this state whether organized under general or special charter, annuity and benefit funds shall be created, established, maintained and administered for firefighters employed by the cities and for the widows, widowers, and children of the firefighters and for all contributors to, participants in, and beneficiaries of any firefighters’ pension fund in operation, by authority of law, in any city at the time this section shall come into effect; provided that before this act shall be in effect in any city to which it applies, it must have been approved by a majority vote of the members elect of the common council of the city. (S. 1, Sub. 1, Ch. 423, L. 1923.)
