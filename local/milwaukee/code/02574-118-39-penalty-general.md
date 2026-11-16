@@ -1,0 +1,3 @@
+# 118-39. Penalty, General.
+
+The owner or other person in charge of any vessel, craft or float, or any other person violating any of the provisions of ss. 118-21, 118-35, 118-38 and 118-47, unless otherwise provided, shall upon conviction thereof be fined not less than $10 nor more than $100 for each offense; and the obstruction of any channel in violation of the terms of this chapter for each period of 24 hours or part thereof shall be considered a separate offense. Every vessel, craft or float, whose owner, master or other person in charge shall become liable as herein provided, shall also be chargeable with the payment of said penalty, and the same shall be and constitute a lien upon such vessel, craft or float, to be enforced as provided by law.
