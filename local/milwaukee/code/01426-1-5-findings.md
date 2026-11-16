@@ -1,0 +1,3 @@
+# 1.5. FINDINGS.
+
+The common council finds that parking places are inherently prone to crimes against parking patrons, vandalism of vehicles, theft of vehicles or property inside vehicles, and other threats to the security of parking patrons and property because the area is often deserted, easily accessed, poorly lighted and for other reasons. The common council further finds that greater oversight of the issuance of new licenses and the renewal of existing licenses for parking places is likely to ameliorate the greater threat to the health, safety and security of parking patrons posed by parking places.
