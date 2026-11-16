@@ -1,0 +1,3 @@
+# c. Separation from the service by resignation or for cause shall cancel all unused accumulated sick and disability leave allowances.
+
+When an employee is reinstated to city employment, any unused accumulated sick and disability leave may be restored in accordance with the policy of the city’s civil service commission. When a former city employee is reinstated to city employment in a position subject to s. 63.27, Wis. Stats., any unused accumulated sick and disability leave may be restored in accordance with the policy of the city’s civil service commission as if the position was subject to the civil service commission.
