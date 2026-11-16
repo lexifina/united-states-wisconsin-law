@@ -1,0 +1,3 @@
+# 8. SPECIFICATIONS.
+
+The committee on finance and personnel of the common council may employ such consulting assistants as it may determine for the purpose of preparing specifications for a group life insurance plan as provided for in this section. The board may establish the rules and regulations which shall be applicable to the submission of bids by qualified insurance companies authorized to do business in the state of Wisconsin at the request of the committee on finance and personnel. The committee on finance and personnel and the common council shall determine the most favorable bid submitted with respect to such group life insurance program.
