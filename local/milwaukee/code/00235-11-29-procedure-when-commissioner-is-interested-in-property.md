@@ -1,0 +1,3 @@
+# 11-29. Procedure When Commissioner is Interested in Property.
+
+If any commissioner of public works shall in any case be directly interested in any property liable to be assessed with benefits on account of any public improvements, or entitled to an assessment of damages arising from an alteration of grade, the common council shall in such case appoint some disinterested person to act in his stead; and the person so appointed shall, for the particular case in which he is so appointed, possess all the powers and authority of, and be subject to all the duties and restrictions imposed by law upon the commissioner of public works. (S. 20, Subch. 7, Ch. 184, L. 1874.)
