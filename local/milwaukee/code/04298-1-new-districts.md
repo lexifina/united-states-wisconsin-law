@@ -1,0 +1,3 @@
+# 1. NEW DISTRICTS.
+
+In preparing the project plan for any new tax incremental district, the commissioner of city development shall include in the plan, as project costs, the costs of all street-paving projects anticipated to occur within the district and within one-half mile of the district's boundaries within the next 6 years, as identified by the city's most recent 6-year local street-paving program. The commissioner shall consult with the department of public works in identifying all street-paving projects to be included in the project plan. The requirement to include street-paving costs in the project plan for a new tax incremental district may be waived by resolution of the common council.
