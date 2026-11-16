@@ -1,0 +1,3 @@
+# 85-12.7. Scheduling of Committee Hearing.
+
+For any license application subject to review by a licensing committee of the common council, the city clerk shall, upon certifying that the application is complete and that any required reports of the police department and department of neighborhood services have been completed, refer the application to the appropriate committee. Upon referral, the application shall be scheduled and heard by the common council committee before the expiration of the period beginning on the date of referral and ending not later than 3 complete periods between regularly scheduled meetings of the common council.
