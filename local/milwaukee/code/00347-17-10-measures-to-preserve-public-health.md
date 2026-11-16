@@ -1,0 +1,3 @@
+# 17-10. Measures to Preserve Public Health.
+
+The commissioner shall give such directions and adopt all such measures for cleaning and purifying all buildings, vehicles, lots and other places and for causing the removal therefrom of any equipment, receptacle, thing, condition, defective plumbing or any sewer condition and of all nauseous, dangerous or toxic substances that may threaten or tend to cause sickness, discomfort or disease or injury as in the commissioner’s opinion may be necessary, and shall cause the discontinuance of procedures or practices that may endanger or threaten the health of the people. The commissioner may do or cause to be done whatever shall be needed for the preservation of the public health of the community and its citizens.
