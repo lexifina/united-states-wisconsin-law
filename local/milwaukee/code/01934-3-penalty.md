@@ -1,0 +1,5 @@
+# 3. PENALTY.
+
+a. Any person violating any of the provisions of this section shall upon conviction thereof be required to forfeit a sum as provided in the penalty provision of s. 346.17, Wis. Stats., 1979, which are adopted and made applicable to the bicycle and/or bus lanes and operators of vehicles thereon, together with the costs of prosecuting such action, except that the violator shall not receive an alternative or included time of imprisonment, but may be sentenced to a term in the county jail or the house of correction upon his failure to pay the forfeiture until the same is paid, but not to exceed a period of 30 days.
+
+b. The operator of a motor vehicle violating any of the provisions of this section shall upon conviction thereof be required to forfeit a sum in accordance with the provisions of s. 346.17, Wis. Stats., 1979, together with the costs of prosecuting such action, except that the violator shall not receive an alternative or included imprisonment, but may be sentenced to a term in the county jail or the house of correction upon failure to pay the forfeiture until the same is paid, but not to exceed 60 days.
