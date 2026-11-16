@@ -1,0 +1,3 @@
+# 350-102. Rules of Uniformity of Compensation for Similar Service.
+
+Appropriations and payments of compensation or rates of wages provided for offices or employment in the city service or in the service of the redevelopment authority of the city of Milwaukee shall be uniform for all offices or employment having substantially similar work requirements, duties, authority and responsibility, and similar requirements as to training and experience; and that the schedules and specifications of grade, titles and compensation of offices or employment when adopted by ordinance by the common council shall be the basis of employment control of all offices or employment in the city service or in the service of the redevelopment authority of the city of Milwaukee.
