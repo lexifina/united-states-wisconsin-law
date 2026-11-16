@@ -1,0 +1,5 @@
+# 107-1. Gambling Places; Penalty.
+
+Every person who as lessee or otherwise shall keep a gambling place, or who shall procure or permit any person to frequent, or any person to go into any building, room, booth, yard, tent, garden, boat, raft, float, vessel or any other place within the city to play for money, or any other valuable thing, at any game, or to bet upon any game, race, or play on any unknown or contingent event, or who shall set up, use, or keep for use, or permit to be used for gambling purposes within the limits of the city any gaming table or gaming device, cards, dice, apparatus, machine or implements such as is usually used for the purpose of playing at any game for money or any other valuable thing shall, upon conviction thereof, be punished by a fine of not less that $100 nor more than $200 and the costs and disbursements of the prosecution, and in default of thereof shall be imprisoned in the county jail or house of correction of Milwaukee county until such fine, costs and disbursements are paid, such imprisonment not to exceed 6 months.
+
+---
