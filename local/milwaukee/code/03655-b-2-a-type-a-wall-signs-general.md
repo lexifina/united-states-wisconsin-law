@@ -1,0 +1,3 @@
+# b-2-a. Type A Wall Signs: General.
+
+A type A wall sign includes, but is not limited to: individual raised letters and symbols, sometimes considered pin-set; a carved entablature-type sign; a general individual-letter, non-illuminated sign; a carved or painted board sign; or a box-cabinet, opaque-face plate panel, such as metal material, where letters or symbols are cut out of the panel. The letters in the panel shall have at least one-half inch of extrusion. A type A wall sign does not include signage with a face plate of plastic, acrylic or similar material, even where the plastic has an opaque background.
