@@ -1,0 +1,3 @@
+# 1. PURPOSE AND FINDINGS.
+
+The common council finds that the physical and architectural character of certain neighborhoods and locations in the city require special regulation with respect to the alteration, rehabilitation and construction of buildings, structures or sites because of significant historical, cultural, social or commercial attributes. In order to promote this goal, an architectural review board is created to review all applications for the alteration, rehabilitation or construction of any building, structure or site in a designated district, except for those exempted under sub. 9, prior to the issuance of permits under s. 200-24 by the department of city development.
