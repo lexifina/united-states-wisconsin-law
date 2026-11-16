@@ -1,0 +1,3 @@
+# 4-16. Garbage Facilities.
+
+Every city of the first class in this state, whether organized under special or general law, is hereby authorized to provide for the disposal of the garbage of such city by the reduction process, or otherwise, and to sell and dispose of the products obtained in the process of garbage disposal or reduction in such manner as such city may determine; and every such city is hereby authorized to incur indebtedness and to issue bonds in the manner provided by law for the erection and maintenance of garbage reduction or disposal plants. This act shall be liberally construed in favor of the city exercising the powers herein granted, and shall not be construed as a limitation upon any powers now possessed by any such city. (S. 926-180 Stats. 1917.)
