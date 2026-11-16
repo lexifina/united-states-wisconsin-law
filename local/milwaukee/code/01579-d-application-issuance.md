@@ -1,0 +1,3 @@
+# d. Application; Issuance
+
+Application for the Class "D" special temporary operator's license shall be made to the city clerk in writing on forms furnished by the city clerk. Such application shall state the name and permanent address of the applicant, the date of birth, the organization and the premises at which the applicant will be working, and the date or dates of the specific event, not to exceed 14 consecutive days, sponsored by the organization. The city clerk shall issue the Class "D" special temporary operator's license upon payment of the license fee required in ch. 81 without referring any of the applications to the common council for action. The license shall state the name of the individual, and the period and the premises for which it is issued.
