@@ -1,0 +1,3 @@
+# 105-137. Assistance to Officers By Citizens
+
+It shall be the duty of all persons in the city, when called upon by any police officer or patrolman to promptly aid and assist him in the execution of his duties. Whoever shall neglect or refuse to give such aid and assistance shall forfeit a penalty of not exceeding $100 in the discretion of the court or magistrate convicting. And if the person offending be a licensed hackman, cabman or drawman, or the driver of any hackney coach, cab, omnibus, dray or wagon or other vehicle, the court or magistrate convicting shall be authorized to give judgment that the license of the said person or of the owner of such vehicle be cancelled and revoked.
