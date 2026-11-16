@@ -1,0 +1,9 @@
+# 309-1. Department of Public Works.
+
+1. DUTIES. a. The department of public works shall be responsible for all matters relating to the design, construction, maintenance and operation of the physical properties of the city of Milwaukee including the streets, street appurtenances, alleys, pedestrian ways, malls, bridges, public buildings, water works, and storm and sanitary collection facilities, parking, the landscaping of public space and the maintenance of vacant, city-owned lots. The department is also responsible for citation processing contract administration, parking checker, tow desk and night parking call-in desk functions, solid waste collection and disposal, street cleaning, snow and ice control and removal, and operation and maintenance of the city’s centralized fleet of motor vehicles.
+
+b. Pursuant to ch. 800, Wis. Stats, the commissioner of public works and the commissioner’s designees may issue citations for nonmoving traffic violations pursuant to the citation procedure in s. 50-25. The commissioner of public works and the commissioner’s designees are deemed traffic officers for the purpose of regulating and enforcing nonmoving traffic violations.
+
+2. COMMISSIONER. The department shall be under the supervision of the commissioner of public works. The commissioner shall appoint the directors of the various divisions in the department, except the divisions of infrastructure services and water works. The commissioner shall have supervision over the division directors and all department employees, except as otherwise provided by s. 8-07 and s. 14-12.5 of the charter. The commissioner shall have charge and custody of all physical property of the city, other than records, not assigned to some other officer or employee.
+
+3. ORGANIZATION. The department shall consist of the divisions of administrative services, infrastructure services, operations and water works.
