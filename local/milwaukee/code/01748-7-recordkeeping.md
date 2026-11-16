@@ -1,0 +1,3 @@
+# 7. RECORDKEEPING.
+
+Each tow truck operator shall at all times maintain a current transport sheet approved as to type and form by the chief of police containing the information required in sub. 2-e. Transaction description records shall be either computer files or written documents approved by the chief of police, or the chief’s designee. Written document transaction description records shall be legible and in ink, and no entry made shall be erased, obliterated or defaced. Written-document and computerized transaction description records shall be open for inspection by the chief of police, or the chief’s designee, at any reasonable time. Written documents shall be retained and computerized files shall be maintained for one year.
