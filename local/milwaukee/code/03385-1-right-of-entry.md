@@ -1,0 +1,3 @@
+# 1. RIGHT OF ENTRY.
+
+For the purpose of securing enforcement of this chapter, the commissioner of neighborhood services and commissioner of health and their respective duly authorized representatives shall have the right and are empowered to enter upon any premises licensed as a manufactured home community, any premises for which application for a manufactured home community license has been made, or any premises whereon units have been placed, located or are about to be placed and located, or maintained, to inspect the same, and all facilities and accommodations connected for compliance with this chapter.
