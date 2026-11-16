@@ -1,0 +1,3 @@
+# 1. DUTIES OF THE COMMISSIONER OF NEIGHBORHOOD SERVICES.
+
+The commissioner of neighborhood services shall be the official custodian of the official map and he shall be charged with the duty of preserving the integrity of such official map, subject to and in accordance with the provisions of s. 62.23(6)(d), Wis. Stats. All applications for building permits within the bed of any streets, alleys, parkways, highways and expressways shall be denied within 30 days from the date of such application. The commissioner of neighborhood services shall receive all appeals to the zoning board of appeals, and it shall be his duty to bring such appeals to the attention of the zoning board of appeals at the next regular meeting of such board.
