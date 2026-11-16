@@ -1,0 +1,3 @@
+# 1. ANNUAL INSPECTION.
+
+All fire escapes shall be inspected by the department at least once each year. If upon inspection the department finds any fire escape which is defective or unsafe for any reason whatsoever, the commissioner shall order the needed repairs and the owner thereof shall immediately make such repairs. If any fire escape is unsafe or defective, the owner thereof shall immediately notify the commissioner of such condition. No owner may permit the use of such unsafe or defective fire escape until repaired and made safe. It shall be unlawful to make any repairs to any fire escape without first obtaining a permit to do so.
