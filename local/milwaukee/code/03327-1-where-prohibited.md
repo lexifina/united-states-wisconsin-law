@@ -1,0 +1,5 @@
+# 1. WHERE PROHIBITED.
+
+a. It shall be unlawful for any person, firm or corporation, or for any officer, member, agent, servant, or employe of any person, firm or corporation to distribute or place, or cause to be distributed or placed, any commercial advertising material in or upon any automobile, steps, lawn, yard, driveway or porch of any private building or residence, unless the said advertising material shall be securely fastened in such manner so that the said material will not likely be scattered or blown on or about said premises or onto adjacent lots or yards, or upon the sidewalks, streets, alleys and other public places within the city.
+
+b. It shall be unlawful to distribute commercial advertising material at any residential building or residential dwelling unit where the owner or occupant has caused to be placed in a position clearly visible to the person making delivery an appropriate sign or notice, or by written notification, stating that no commercial advertising material may be placed on their property.
