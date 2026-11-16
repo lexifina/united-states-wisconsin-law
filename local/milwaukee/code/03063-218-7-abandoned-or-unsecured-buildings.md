@@ -1,0 +1,3 @@
+# 218-7. Abandoned or Unsecured Buildings.
+
+Whenever any building, structure or part thereof is abandoned or unsecured, with one or more doors or windows removed or opened, leaving the interior of such building, structure or part thereof exposed to the elements or accessible to trespassers, so that crime may be committed, the building, structure or part thereof may be deemed to be dangerous, unsafe and a menace to public safety, susceptible to theft of its contents or likely to expose the city to general liability, and may be condemned by the commissioner in accordance with s. 66.0413, Wis. Stats., or boarded by the department of public works at the request and direction of the chief of police.
