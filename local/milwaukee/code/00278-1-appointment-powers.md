@@ -1,0 +1,3 @@
+# 1. APPOINTMENT; POWERS.
+
+The board of harbor commissioners shall fill any vacancy in the existing position of harbor master and appoint any additional harbor masters which may be authorized by the common council, but all such appointments shall be in accordance with the provisions of ss. 63.18 to 63.53, Wis. Stats., as now in force or hereafter amended, and rules of the board of city service commissioners. The duties of any harbor master shall be those heretofore or hereafter prescribed by the common council by ordinance or resolution, and such additional duties, not in conflict with those prescribed by the common council, as shall be prescribed by the board of harbor commissioners from time to time.
