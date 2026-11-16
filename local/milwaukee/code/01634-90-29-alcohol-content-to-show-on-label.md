@@ -1,0 +1,3 @@
+# 90-29. Alcohol Content to Show on Label.
+
+No fermented malt beverages or intoxicating liquors shall be sold unless the barrel, keg, cask, bottle or other container containing the same shall have thereupon at the time of a sale a label of the kind and character required by statute. Every bottle shall contain upon the label thereof a statement of the contents in fluid ounces in plain and legible form. No bottle or other container shall be refilled as permitted in s. 90-31-1-b, unless there is a label or other identification on the container bearing a statement of its contents in fluid ounces in plain legible type.
