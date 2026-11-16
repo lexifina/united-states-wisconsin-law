@@ -1,0 +1,3 @@
+# a. Findings.
+
+The common council finds food peddler vehicles parked on the public right-of-way in areas where there is a high concentration of traffic and pedestrian density jeopardize the safety of pedestrians and drivers, and dangerously increase traffic congestion. The common council further finds limiting the locations and times these vehicles may park on the public right-of-way in specified areas contributes to public safety. The common council shall review annually the ordinances relating to food peddler vehicles. It is the intent of the common council to work in cooperation with the police department, health department, and department of public works to administer its food peddler vehicle program.
