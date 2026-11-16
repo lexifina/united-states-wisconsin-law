@@ -1,0 +1,7 @@
+# 6. CITY CONTRIBUTIONS.
+
+Contributions by the city and city agencies shall be made as follows:
+
+a. Retirement Fund. On account of members, retired members, survivors, and beneficiaries who are not participants in the combined fund, there shall be paid annually into the retirement fund by the city and city agencies for the preceding fiscal year an amount equal to the “normal contribution” as that term is defined in subd. 1, plus the amount required to bring the expected actuarial funded status of the retirement fund, as of the date the contribution is payable, to a percentage in excess of 100%.
+
+a-1. The normal contribution for the retirement fund for the preceding fiscal year shall be the growth in actuarial accrued liability expected as a result of service in that year for all members participating in the retirement fund reduced, but not below zero, by member contributions expected to be deposited in the retirement fund under sub. 7. The actuarial accrued liability as of the valuation date shall be the portion of the total liabilities of the retirement fund that is based on service earned as of the valuation date by each active member, beneficiary and separated vested member who has not withdrawn accumulated contributions. The normal contribution shall be determined separately in respect of firemen and policemen. The determination of the normal contribution shall be based on such interest,
