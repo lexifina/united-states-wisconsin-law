@@ -1,0 +1,9 @@
+# 2. BENEFITS.
+
+a. An eligible employee who has attained an associate degree in fire science and technology shall receive an annual educational program payment of $225 according to the terms and conditions set forth in sub. 3. Furthermore, for calendar year 2006 payments, an employee who is a registered nurse and whose education is less than a bachelor’s degree shall receive $225; however, no payment shall be provided unless such employee possesses a current registered nurse license.
+
+b. An employee who has a bachelor’s degree in public administration, business administration or management, psychology, nursing, personnel administration or management, or an equivalent degree, such equivalency determined by the department of employee relations, and effective for payments for calendar year 2009, public health, chemical engineering, training and development, physical education, health education, or physician assistant, shall be eligible for an annual payment of $325, subject to the terms and conditions set forth in sub. 3.
+
+c. An eligible employee who has attained a master’s degree in public administration, business administration or management, psychology, nursing, personnel administration or management, or an equivalent degree, such equivalency determined by the department of employee relations, and effective for payments for calendar year 2009, public health, chemical engineering, training and development, physical education, health education, or physician assistant shall be eligible for an annual payment of $425, subject to the terms and conditions set forth in sub. 3.
+
+d. An employee who is eligible for more than one of the educational program payments provided in pars. a to c in a calendar year shall only be entitled to receive the largest of the payments for that calendar year.
