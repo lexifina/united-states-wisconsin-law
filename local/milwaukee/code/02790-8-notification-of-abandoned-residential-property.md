@@ -1,0 +1,3 @@
+# 8. NOTIFICATION OF ABANDONED RESIDENTIAL PROPERTY.
+
+If inspection of the residential property required under sub. 7 shows the property is abandoned, or if the mortgagee or agent otherwise becomes aware of abandonment, the mortgagee or agent shall file notification of the abandoned property within 5 working days on a form or by an electronic process prescribed by the commissioner that includes a description of the external condition of the property and whether there is an accessible structure on the property. The notification filing shall identify the person residing in the 7-county area identified in s. 200-52.5-2-j authorized by the mortgagee to enter upon the property and to conduct repairs or maintenance, and secure access, as required in sub. 9.
