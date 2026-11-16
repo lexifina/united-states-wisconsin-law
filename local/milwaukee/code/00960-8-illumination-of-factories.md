@@ -1,0 +1,3 @@
+# 8. ILLUMINATION OF FACTORIES.
+
+No employer and no officer or agent of any employing corporation, co-partnership or association shall cause or permit any person to be employed in any factory or working place at a place so far removed from a window or other light-giving aperture and so far from an artificial light as to be injurious to the eyes or eyesight of the average man, and in the seasons of the year when a working day is longer than a day of light or when night work is done, each employer shall furnish adequate artificial light at all times when the light of the sun is not sufficient to give adequate light for the work to be done.
