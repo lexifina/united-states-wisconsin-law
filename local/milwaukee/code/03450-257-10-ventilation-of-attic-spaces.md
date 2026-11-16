@@ -1,0 +1,3 @@
+# 257-10. Ventilation of Attic Spaces.
+
+Attic spaces and spaces between roofs and top floor ceilings shall be provided with openings to effectuate cross-ventilation in these areas. Said openings shall be protected against entrance of snow, rain, insects and birds. The free vent area shall be one three-hundredths of the ceiling area. In attics 50% of the ventilating area is to be located in the upper portion of the space to be vented and with the balance of the required ventilation area provided in the eave or cornice. Spaces between roofs and top floor ceilings shall be provided with openings to effectuate cross-ventilation in these areas.
