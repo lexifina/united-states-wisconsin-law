@@ -1,0 +1,3 @@
+# 1. APPLICABILITY.
+
+No person may operate a residential living facility unless all of the requirements of this section as well as all general requirements of this chapter are complied with. For the purpose of interpreting the requirements of the designated sections applicable in the enforcement of this section, "multiple dwelling" or "dwelling" shall be interpreted to mean "residential living facility", and "dwelling units" shall be interpreted to mean "sleeping rooms" or "sleeping dormitory". Every dwelling unit located within a residential living facility shall comply with all of the requirements for dwelling units as established in accordance with this chapter.
