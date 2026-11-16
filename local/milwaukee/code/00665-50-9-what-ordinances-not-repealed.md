@@ -1,0 +1,3 @@
+# 50-9. What Ordinances Not Repealed.
+
+All ordinances passed to provide for the issue of corporate bonds, to establish grade, to set up salary and positions, to grant franchises to public utilities and to regulate their use, to change the names of certain streets, to pave streets and sidewalks, and to grant highway and other privileges, are declared not to come within the provisions of s. 50-8 and are not repealed by the provisions thereof; provided, however, that any and all provisions of the code mentioned in this section conflicting with any of the provisions of these general ordinances are repealed.
