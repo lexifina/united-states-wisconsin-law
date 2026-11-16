@@ -1,0 +1,3 @@
+# 200-45. Approval of Existing Occupancies.
+
+Upon written request from an owner, the commissioner of neighborhood services shall certify and issue a certificate of legality for the continuance of an existing occupancy or use of any existing building, structure, premises, or part thereof, if, after verification of the records on file in the commissioner of neighborhood services' office, and after inspection, it is found that the occupancy or use is a permitted and lawful occupancy or use under current code requirements, and, provided further, that no fire hazards or other hazards are found in the building, structure, premises or part thereof.
