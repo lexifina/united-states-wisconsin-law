@@ -1,0 +1,3 @@
+# a. By City Employees.
+
+All city employees other than members of the police force who enter residences or business places in the city for the purpose of performing inspections or other related services shall be required as a condition of obtaining access to such residence or business to wear an identification badge bearing the photograph, name and/or employee number and that such person be designated as an employee of the city. Such badge shall be worn on the front part of the employee’s outer garment so that the same shall be easily visible at all times during the performance of such employee inspection or other related duties. This section shall not apply to inspectional personnel of the health department while in performance of job duties which require anonymity.
