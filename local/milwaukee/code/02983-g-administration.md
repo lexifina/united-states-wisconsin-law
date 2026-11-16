@@ -1,0 +1,3 @@
+# g. Administration.
+
+The administrator shall be responsible for the administration of this section, and in that capacity has the authority to create and implement program documents, guidelines, and regulations necessary for the implementation of this section. If it is determined that a building owner or any person subject to the provisions of this section fails to meet any requirement of this section, the administrator shall mail a warning notice to the building owner or person. The notice shall specify the reasons why the building owner or person fails to meet the requirements of this section. The notice shall indicate that the building owner or person has 60 days to comply with the applicable requirement.
