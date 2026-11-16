@@ -1,0 +1,5 @@
+# 11-19. Streets: Grading; Vacation.
+
+1. Whenever the common council of the said city of Milwaukee shall have changed and altered the established grade of any street therein in the manner provided by law, after such street shall have been once graded and paved to the established grade, and any part or portion of said street shall have been improved and brought to the grade so altered and changed, it shall be, and is hereby made the duty of the said common council, to cause the remaining portion of said street, the grade of which has been so altered and changed, to be graded and graveled or paved to such altered and changed grade, within one year from the time of the improvement of any portion of said street, to the grade so changed and altered.
+
+2. It shall not be necessary to give any notice except by publication in the official newspapers of said city, in the manner provided by law, to any person, of the vacation or proposed vacation of any street, alley or public place, under the provisions of section 22, of chapter 6, [S. 22, Subch. 6, Ch. 184, L. 1874], of said charter. (S. 1, 2, Ch. 374, L. 1889.)
