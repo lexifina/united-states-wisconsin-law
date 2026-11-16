@@ -1,0 +1,3 @@
+# 200-11.5. Enforcement of Codes Against Historic Structures.
+
+Except in cases where a structure poses an immediate threat to public health and safety, the commissioner shall stay enforcement of chs. 218 and 275 of this code and s. 66.0413, Wis. Stats., against any structure which has local or national designation as an historic structure, or which is part of a local or national historic site or district, provided that the owner of such structure has obtained a mothballing certificate from the historic preservation commission, in accordance with the provisions of s. 320-21-15, and, subsequently, a mothballing permit from the department upon payment of the fee provided in s. 200-33 and in compliance with any rules and regulations of the commissioner.
