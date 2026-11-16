@@ -1,0 +1,3 @@
+# 3. CHANGE OF OFFICERS.
+
+Whenever a corporation or licensed limited partnership licensed to sell intoxicating liquor or fermented malt beverages changes any of its corporate officers, directors or members, it shall be the duty of the corporation agent to file with the city clerk a statement of the change on a form provided therefor. Notice to the city clerk shall be given not later than 10 calendar days after any change is made. This subsection shall not apply to hotels concessionaires in public auditoriums, municipal festival organizations, the Wisconsin center district established pursuant to ch. 229, Wis. Stats., or duly organized fraternal organizations nor when a change in the corporate setup is necessitated by the death of officers or directors.
