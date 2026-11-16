@@ -1,0 +1,3 @@
+# 2. OBJECTIVE; PROPERTY QUALIFICATION.
+
+The city seeks to preserve properties that are classified as neighborhood property under s. 304-49-1-d-1 and that are improved residential lots containing 4 or fewer housing units each, as well as properties that are classified as development property under s. 304-49-1-b and that are improved with mixed-use, commercial and residential structures, and that, regardless of residential use or mixed use, are worthy of restoration or rehabilitation because of such factors as neighborhood context, architectural characteristics or quality, or historic status of the structures or their neighborhoods.
