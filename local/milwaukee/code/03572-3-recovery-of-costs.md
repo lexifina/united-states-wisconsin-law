@@ -1,0 +1,3 @@
+# 3. RECOVERY OF COSTS.
+
+If the actual costs of implementing an erosion control plan exceeds the amount deposited in the irrevocable letter of credit, the department shall recover the additional cost from the prime contractor or owner by initiating within 30 days a court action to recover from such person an amount sufficient to compensate the city for the expense and labor in making such repairs or providing such utilities or fuel services as well as associated administrative costs. Administrative costs shall be deemed to be no less than $50 per hour per inspector field hour incurred pursuant to actions under this section.
