@@ -1,0 +1,3 @@
+# 1. COUNCIL APPROVAL.
+
+In all cities of the first class in this state whether organized under general or special charter, annuity and benefit funds shall be created, established, maintained and administered for policemen employed by such cities and for the widows and children of such policemen and for all contributors to, participants in, and beneficiaries of any policemen’s pension fund in operation, by authority of law, in any such city at the time this section shall come into effect; provided that before this act shall be in effect in any city to which it applies, it must first have been approved by a majority vote of the members elect of the common council of such city.
