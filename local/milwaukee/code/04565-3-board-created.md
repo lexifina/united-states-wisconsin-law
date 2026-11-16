@@ -1,0 +1,5 @@
+# 3. BOARD CREATED.
+
+a. There is created an administrative review board of appeals consisting of 5 members which shall have the duty and responsibility of hearing appeals from initial administrative determinations or decisions of officers, employees, agents, agencies, committees, boards and commissions of the city filed in accordance with s. 68.10, Wis. Stats., and making a final determination thereon. In conducting administrative review hearings and making final decisions the board shall be governed by ss. 68.11 and 68.12, Wis. Stats. The board shall consist of a duly licensed attorney member of the State Bar of Wisconsin having practiced law within the state for not less than 7 years, to be appointed by the city attorney, one member of the common council, to be appointed by the president of the common council, and 3 citizens, one to be appointed by the president of the common council and 2 to be appointed by the mayor. The members of the board shall be subject to confirmation by the common council.
+
+---
