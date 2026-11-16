@@ -1,0 +1,3 @@
+# 246-7. Manufactured Home Community Licenses.
+
+Any person desiring to continue operating or to establish or maintain a manufactured home community on any premises in the city shall file a written application with the city clerk on forms furnished for such purposes. If the application is made by a person other than the owner of the premises, it shall be accompanied by a duly verified affidavit of the owner that the proposed manufactured home community is authorized by the owner and that the person making the application is authorized to make the application. The application shall be accompanied by the license fee as set forth in s. 200-33-26.5.
