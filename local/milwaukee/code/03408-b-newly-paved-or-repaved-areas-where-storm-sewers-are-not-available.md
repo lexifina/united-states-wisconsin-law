@@ -1,0 +1,3 @@
+# b. Newly Paved or Repaved Areas Where Storm Sewers Are Not Available.
+
+Where no public storm sewer is available or where the commissioner determines that natural absorption, permeable paving, or combination thereof may accommodate all on-site water within the property, the commissioner may allow a drainage system which is not connected to a storm sewer. The commissioner may request soil borings, absorption tests, engineering calculations prepared and sealed by a registered civil engineer or other information to verify that the water can be disposed of within the property. No water shall be drained across or onto a public street or private property under different ownership than the property generating or containing the surface water.
