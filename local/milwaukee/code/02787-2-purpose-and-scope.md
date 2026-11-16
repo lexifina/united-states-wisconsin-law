@@ -1,0 +1,8 @@
+# 2. PURPOSE AND SCOPE.
+
+The purpose of this section is to establish a registration program to monitor residential properties pending foreclosure to identify at-risk properties, and to regulate the securing and maintenance of abandoned residential properties in foreclosure. This section is intended to reduce and prevent neighborhood blight, to ameliorate conditions that threaten public health, safety and welfare, to promote neighborhood stability and residential occupancy by preserving the condition and appearance of residential properties, and to maintain residential property values and assessments.
+
+---
+
+-24d-
+It is declared a matter of public policy and an exercise of the city's police power that mortgagees initiating foreclosure proceedings against a residential property are required to register with the city. This registration process will give city agencies the means of contacting those responsible for the foreclosure proceedings and mortgages at issue, those responsible for the inspections required in this section, and those responsible for the securing and maintenance of abandoned property as required in this section. The purpose of the registration fee is to partially recover administrative costs associated with this registry. Nothing in this section shall be construed as waiving, relieving or otherwise excusing an owner of residential property from complying with applicable building codes and ordinances, and the owner shall at all times remain responsible and liable therefor. Nothing in this section is intended to affect the right to foreclose as provided by state law.
