@@ -1,0 +1,3 @@
+# 12-21. Damages, Penalty.
+
+No person shall break open or make connections with any public sewer, except by the consent and under the direction of the commissioner of public works; and any person who shall do so, or shall willfully or maliciously obstruct, damage or injure any public or private sewer or drain in said city, or willfully injure any of the materials employed or used in said city for the purposes of sewerage, shall be deemed guilty of a misdemeanor, and upon conviction thereof shall be fined not more than five hundred dollars or imprisoned in the county jail not to exceed three months. (S. 23, Subch. 8, Ch. 184, L. 1874; am. Ch. 297, L. 1907.)
