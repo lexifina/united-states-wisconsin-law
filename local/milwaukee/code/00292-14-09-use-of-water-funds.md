@@ -1,0 +1,3 @@
+# 14-09. Use of Water Funds.
+
+Cities of the first class, whether operating under general or special charter, are hereby authorized and empowered to use any funds derived from its water plant over and above such as are necessary to meet operation, maintenance, depreciation, interest and sinking funds, new construction or equipment or other indebtedness, for purposes of sewerage construction work other than such as is chargeable against abutting property; or they may turn such funds into the general city fund to be used for general city purposes, or may place such funds in a special fund to be used for special municipal purposes. (S. 1, Ch. 390, L. 1913.)
