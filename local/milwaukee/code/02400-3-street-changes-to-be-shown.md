@@ -1,0 +1,3 @@
+# 3. STREET CHANGES TO BE SHOWN.
+
+The locating, widening or closing, or the approval of the locating, widening or closing of streets, alleys, parkways, highways or expressways under provisions of law other than this section shall be deemed to be a change or addition to the official map and shall be subject to the provisions of ss. 113-30 to 113-34, except that changes or additions made by a subdivision plat approved by the city under ch. 236, Wis. Stats., shall not require the public hearing specified in this subsection if the changes or additions do not affect any land outside the platted area.
