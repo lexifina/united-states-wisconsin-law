@@ -1,0 +1,3 @@
+# 3. REMOVAL AND IMPOUNDMENT WITHOUT PLACARD.
+
+If a bicycle is locked or otherwise attached to any item in a manner that impedes vehicular or pedestrian traffic on a public way, or if a bicycle is parked, locked or left on the public way in a manner that blocks or impedes entrance or exit to a building or lawfully parked motor vehicle, or in a manner that constitutes a threat to public health or safety, the bicycle may be immediately removed in the absence of the bicycle owner or person authorized by the owner to operate or have possession of the bicycle. The bicycle may be removed by persons acting under the authority of the chief of police or the commissioner of public works and shall be impounded in facilities designated by the police department.
