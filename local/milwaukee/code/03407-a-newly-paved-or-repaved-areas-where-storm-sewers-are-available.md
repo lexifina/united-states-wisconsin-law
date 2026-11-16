@@ -1,0 +1,3 @@
+# a. Newly Paved or Repaved Areas Where Storm Sewers Are Available.
+
+All storm water which is generated from a newly paved or repaved area of more than 1,000 square feet, such as a parking lot, terrace or patio area, loading areas or other hard surface, shall be disposed of within the lot lines through a sewer, permeable paving, natural absorption or combination thereof without discharging to adjacent private or public property not specifically designed for this purpose. No such paved or hard surface shall be paved and contoured in such a way as to interrupt a natural drainage system serving adjacent properties. No such paved area shall be paved or contoured in such a way as to impose a greater drainage burden on adjacent property.
