@@ -1,0 +1,3 @@
+# 4. COMMITTEE HEARING.
+
+The hearing required by s. 66.0703(7)(a), Wis. Stats., shall be held before an appropriate committee of the common council. The chairman of said committee may appoint, on a temporary basis, any other member or members of the council to serve on said committee during the absence of any member thereof. After the hearing, the committee may take action approving, modifying, or disapproving of said report or final resolution or both, and may make recommendation concerning the same to the council. The council may thereafter take action according to s. 66.0703(8), Wis. Stats.
