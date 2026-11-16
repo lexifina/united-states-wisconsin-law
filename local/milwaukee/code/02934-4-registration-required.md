@@ -1,0 +1,6 @@
+# 4. REGISTRATION REQUIRED.
+
+a. The owner of any building that has become vacant shall within 30 days after the building becomes vacant or within 30 days after assuming ownership, whichever is later, file a registration statement and pay a registration fee as prescribed in s. 200-33-64 for each such building with the department on forms provided by the department.
+b. In addition to other information, the registration statement shall include the name, street address and telephone number of a person 21 years of age or older, designated by the owner or owners as the authorized agent for receiving notices of code violations and for receiving process, in any court proceeding or administrative enforcement proceeding, on behalf of the owner or owners in connection with the enforcement of this section. This person shall reside within the 7-county area as described in s. 200-51.5-2-j.
+c. The owner shall be required to renew the registration for successive 6-month periods as long as the building remains vacant and shall pay a registration renewal fee as prescribed in s. 200-33-64 for each registered building.
+d. If, at the time of any 6-month inspection by the city, the building is in violation of any provision of this section, the owner shall pay a vacant building inspection renewal fee as provided in s. 200-33-64.
