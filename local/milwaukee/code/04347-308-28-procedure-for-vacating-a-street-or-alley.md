@@ -1,0 +1,3 @@
+# 308-28. Procedure for Vacating a Street or Alley.
+
+1. ABUTTING PROPERTY OWNERS OR COMMON COUNCIL TO INITIATE. Pursuant to s. 62.73, Wis. Stats., vacation of any street or alley under the control of the city may be initiated either by a petition to the common council signed by the owners of all property which abuts the street or alley proposed for vacation or by a resolution adopted by the common council. Vacation may be initiated by common council resolution only if the city, one of its affiliated agencies or another governmental unit is the owner of property abutting the street or alley proposed for vacation, or if the vacation is a necessary component of a publicly-supported project of the city, one of its affiliated agencies or another governmental unit.
