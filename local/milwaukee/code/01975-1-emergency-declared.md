@@ -1,0 +1,3 @@
+# 1. EMERGENCY DECLARED.
+
+There is declared an emergency to exist in the city of Milwaukee by reason of a snowstorm whenever snow falls during any period of 24 hours or less to a depth which is determined and declared by the commissioner of public works to constitute a public hazard impairing transportation, the movement of food and fuel supplies, medical care, fire, health, and police protection, and other vital facilities of the city. Such emergency is declared by the commissioner of public works until such time as snow-plowing operations have been declared completed by the commissioner of public works.
