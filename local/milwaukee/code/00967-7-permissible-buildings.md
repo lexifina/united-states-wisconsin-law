@@ -1,0 +1,3 @@
+# 7. PERMISSIBLE BUILDINGS.
+
+Dry cleaning equipment shall not be installed in any building a part of which is occupied as a dwelling nor in any building or portion of a building except a single story structure; provided, that this subsection shall not apply to that part of any building for which the department of city development had, prior to May 9, 1997, issued an occupancy permit for operation of a dry cleaning establishment. The floor of every dry cleaning equipment area shall be constructed of materials which are impervious to dry cleaning solvents. Every such building shall be structurally sound and in good state of maintenance and repair.
