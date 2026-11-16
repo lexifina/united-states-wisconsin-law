@@ -1,0 +1,3 @@
+# 5. RECORDS.
+
+The commissioner shall keep comprehensive records of all applications for permits, permits and fees therefor, approvals and certificates of occupancy issued. The commissioner shall also keep records of all inspections made and reports rendered, and of orders or citations issued, together with all correspondence and statistics on the various phases of construction and housing. All records maintained pursuant to this subsection shall be open to public inspection at reasonable hours, but shall not be removed from the office in which they are located. Certified copies of any record may be obtained upon payment of the fee specified in s. 200-33 and in compliance with any rules and regulations of the commissioner.
