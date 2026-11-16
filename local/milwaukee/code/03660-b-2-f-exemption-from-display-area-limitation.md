@@ -1,0 +1,3 @@
+# b-2-f. Exemption from Display Area Limitation.
+
+A professional nameplate, street address sign, historical tablet or marker, or sign indicating membership in a civic, business or professional organization shall not be included when calculating the total display area of wall signage provided the aggregate display area of all such signs does not exceed 6 square feet. If the aggregate display area of all signs of these types exceeds 6 square feet, only the portion of the display area in excess of 6 square feet shall be included in the calculation of the total display area of signs on the premises.
