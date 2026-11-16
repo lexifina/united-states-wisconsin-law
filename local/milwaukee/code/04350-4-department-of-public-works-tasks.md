@@ -1,0 +1,13 @@
+# 4. DEPARTMENT OF PUBLIC WORKS TASKS.
+
+Upon receipt of a preliminary vacation application, or resolution initiating a vacation, from the department of city development, the department of public works shall complete the following tasks:
+
+a. Prepare a map and legal description of the area to be vacated, said map and description to be used in processing the vacation proposal. Such map shall also show the boundaries of all properties which abut the area to be vacated and the tax key numbers of such properties.
+
+b. If the vacation procedure was initiated by an application from a property owner, attach to the map and legal description one or more separate sheets of paper that list all tax key numbers shown on the map, along with the names of the owners of record of the corresponding properties as specified in the records of the commissioner of assessments. Next to each name there shall be a space for the property owner’s signature and a space for notarization of such signature. This combination of map, legal description and ownership information shall constitute a vacation petition.
+
+c. Provide notice of the proposed vacation to each private utility serving the area in question.
+
+d. Transmit copies of the map and legal description, along with a request for written comments on the proposed vacation, to each division of the department of public works and to the fire department. The department of public works shall prepare a single, coordinated report containing comments and other information provided by its divisions and the fire department. The coordinated report shall include a statement of the costs that will be incurred by the city as a result of the vacation, including, but not limited to, costs of easement preparation, pavement and light removal, closing of intersections, utility relocation or abandonment and equity in catch basins and street trees. In addition, the coordinated report shall include a benefit assessment for the proposed vacation prepared by the department of public works in accordance with s. 66.0703, Wis. Stats.
+
+e. Transmit the completed map, legal description, list of tax key numbers and property owner names (if required) and coordinated report to the department of city development. The department of public works shall make its best effort to provide all of these items to the department of city development within 30 days of receipt of the preliminary vacation application, and, in the case of a vacation initiated by an application from an abutting property owner, may transmit the vacation petition to the department of city development before transmitting the coordinated report so as to expedite the process of collecting signatures on the petition.
