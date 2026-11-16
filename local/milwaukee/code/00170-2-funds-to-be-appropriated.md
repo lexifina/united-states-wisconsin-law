@@ -1,0 +1,3 @@
+# 2. FUNDS TO BE APPROPRIATED.
+
+Whenever the commissioner of public works is authorized by the vote of at least 3/4 of the members of the common council at the time of the vote, the commissioner may let a contract or contracts or enter into an agreement for the doing of any work for which such necessary materials have been purchased, without the intervention of a formal contract. In case such resolutions shall thereafter be duly passed by the vote aforesaid by the common council and take effect, the money so appropriated may, upon itemized statements duly audited by the commissioner of public works and city comptroller be drawn out of the city treasury upon the order of the mayor and clerk, countersigned by the city comptroller.
