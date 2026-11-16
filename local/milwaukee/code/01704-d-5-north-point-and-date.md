@@ -1,0 +1,17 @@
+# d-5. North point and date.
+
+d-6. In the event that more than one recycling, salvaging or towing or secondhand motor vehicle dealer business occupies the premises, the applicant premises description in relation to those other businesses on the premises.
+d-7. Any other reasonable and pertinent information the common council may from time to time require.
+2. FINGERPRINTING. Every applicant for a secondhand motor vehicle dealer's license shall be exempt from the fingerprinting requirement provided in s. 85-21-1.
+3. FEE. Each license application shall be accompanied by the fee specified in s. 81-104.6.
+1. INVESTIGATION. Every license application shall be referred to the chief of police and the commissioner of neighborhood services, each of whom shall cause an investigation to be made and report their findings to the licensing committee in accordance with s. 85-21-2.
+2. HEARING. Each application for a new license shall be referred to the licensing committee for a hearing in accordance with s. 85-2.7.
+92-49. Transfers and Changes. See s. 85-19 and ss. 85-35 to 85-39 for provisions relating to the transfer of licenses and changes to applications.
+a. Application for the renewal of a secondhand motor vehicle dealer's license shall be made to the city clerk. The clerk shall refer the application to the chief of police and the commissioner of neighborhood services for review.
+b. If the chief of police and the commissioner of neighborhood services indicate that the applicant still meets the licensing qualifications, the application shall be referred to the common council for approval unless a written objection has been filed with the city clerk at least 45 days prior to the date on which the license expires. Any interested person may file an objection. A written objection shall meet the definition in s. 85-2-4 and shall comply with the requirements of s. 85-3-3.
+c. If an objection is filed, or if a determination is made that the applicant no longer meets the licensing qualifications, the application shall be forwarded to the licensing committee for a hearing on whether the application should be recommended to the common council for renewal or non-renewal.
+a. Any license issued under this subchapter may be not renewed, suspended or revoked for cause by the common council after notice to the licensee and a hearing. If there is a possibility that the licensing committee will not recommend renewal of the license, or if suspension or revocation proceedings are initiated, the procedures for notice and committee hearing and for the committee report, recommendations and common council consideration provided in ss. 85-3 to 85-5 shall apply.
+b. Suspension or revocation proceedings may be initiated by the licensing committee upon its own motion, or upon sworn written charges made and filed with the city clerk by the chief of police or upon a sworn written complaint filed with the city clerk by any interested party.
+3. DISQUALIFICATION. Whenever any application is denied, or a license is revoked, surrendered or not renewed, the procedures provided in ss. 85-13, 85-15 and 85-17 shall apply.
+4. TRUTH OF STATEMENTS AND AFFIDAVITS. See s. 85-34 for matters relating to truth of statements and affidavits.
+1. RECORDS TO BE KEPT ON TRADE-INS. Any person, firm or corporation licensed under this section shall, whenever a secondhand motor vehicle is taken in trade as part of a transaction, maintain records of the transaction in accordance with ch. Trans 138, Wis. Adm. Code, as amended.
