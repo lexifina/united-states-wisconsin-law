@@ -1,0 +1,5 @@
+# 4. CHARGES AND COSTS.
+
+a. If a person is found to be in violation of the requirements of this section, the person shall be subject to a special charge of $75. There shall be an additional special charge of $100 for failure to clear or otherwise abate any condition that remains in violation of this section. Upon a subsequent failure to comply with this section in the same calendar year, the person shall be subject to a special charge of $125. Any costs incurred by the city in abatement or remediation shall constitute additional special charges.
+
+b. Special charges made under this subsection shall be due and payable 30 days after billing or, if not paid within that time, become a lien on the subject property as provided in s. 66.0627, Wis. Stats. The lien shall take effect as of the date of delinquency and shall include an administrative charge of $25. The lien shall automatically be extended upon the current or next tax roll as a delinquent tax against the property and all proceedings in relation to the collection, return and sale of the property for delinquent real estate taxes shall apply to such charge.
