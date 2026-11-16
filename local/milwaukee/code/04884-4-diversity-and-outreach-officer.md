@@ -1,0 +1,3 @@
+# 4. DIVERSITY AND OUTREACH OFFICER.
+
+The diversity and outreach officer shall, under the direction of the employee relations director, manage the day-to-day operations of the office of diversity and outreach; perform complaint intake functions; investigate complaints; serve as the city’s Americans with Disabilities Act coordinator; ensure compliance with applicable ordinances, statutes, laws and executive orders; have responsibility and authority for the development and implementation of a comprehensive diversity, equal employment opportunity and affirmative action plan for the city; and function as the liaison between the fire and police departments, the fire and police commission, the media and the community.
