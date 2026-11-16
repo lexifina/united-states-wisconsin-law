@@ -1,0 +1,3 @@
+# 11-23. Appeal Exclusive Remedy.
+
+The appeal given by the last preceding section from the assessment of the commissioner of public works as confirmed by the common council, to the said circuit court, shall be the only remedy for the recovery of any damages, costs and charges arising from any alteration of grade by the said city, or sustained by reason of any proceedings or acts of the said city or its officers, in the matter to which such assessment of damages or benefits relates; and no action at law shall be maintained for such damages or injuries, whether arising from an alteration of grade or otherwise. (S. 12, Subch. 7, Ch. 184, L. 1874.)
