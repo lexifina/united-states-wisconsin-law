@@ -1,0 +1,3 @@
+# 11-18. Effect of Invalid Street Grade Alteration.
+
+In every city of the first class, within this state, whether such city is organized under general or special charter, whenever the grade of any street of such city has been or shall hereafter be permanently established by ordinance, and such street actually graded to conform to such established grade, and the grade so established has been or may hereafter be changed or altered by such city; and whenever by any omission or error or other cause, the proceedings for such change of grade shall be determined to be without authority of law, illegal or unauthorized, the benefits accruing to any lot or parcel or land in consequence of the changed grade, shall be deducted in the estimation of damages. (S. 1, Ch. 214, L. 1901.)
