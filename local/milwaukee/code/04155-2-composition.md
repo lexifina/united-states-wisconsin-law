@@ -1,0 +1,3 @@
+# 2. COMPOSITION.
+
+The board of absentee ballot canvassers shall be composed of the election commission executive director, or a qualified elector of the city designated by the executive director, and 2 other qualified electors of the city appointed by the executive director for a term of 2 years commencing on January 1 of each odd-number year, except that any member who is appointed to fill a permanent vacancy shall serve for the unexpired term of the original appointee. The executive director may appoint additional inspectors under s. 7.30(2)(a), Wis. Stats., to assist the board in canvassing absentee ballots under this section.
