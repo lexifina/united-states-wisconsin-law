@@ -1,0 +1,3 @@
+# 7. DELINQUENT PAYMENTS.
+
+The commissioner of city development shall investigate and advise the commissioner of public works in the first instance and thereafter that the conditions of this section for the deferral of the payment of the assessment do in fact exist. Nothing herein shall preclude or shall prevent the payment in full of the assessment before it is due and no interest shall be added to the assessment from the levy to the date of payment if payment is duly made. Other provisions applicable to delinquent payments of assessment shall apply in like manner to delinquent payments under this section. The assessment shall be considered delinquent if not paid during the current collection period of the tax roll upon which the amount of the assessment was placed.
