@@ -1,0 +1,3 @@
+# 1. DECLARATION OF POLICY.
+
+It is a goal of the city and a matter of legitimate concern to its government, constituents and environment, that the city reduce the burning of conventional motor vehicle fuels and increase the use of vehicles powered by clean energy sources. It shall be city policy that purchasing decisions reflect that goal, and when vehicles are replaced or added to municipal fleets, the purchase of low- and zero-emission vehicles shall be prioritized to the greatest extent practicable. The city will lead by example in making economically and environmentally responsible purchasing decisions which will encourage individuals, businesses and other levels of government to do the same.
