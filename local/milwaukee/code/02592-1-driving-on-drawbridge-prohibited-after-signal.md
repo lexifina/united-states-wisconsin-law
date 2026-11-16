@@ -1,0 +1,3 @@
+# 1. DRIVING ON DRAWBRIDGE PROHIBITED AFTER SIGNAL.
+
+Any person or persons who shall walk or attempt to walk on the draw of the aforesaid bridges, or propel any automobile, bicycle or other similar vehicle on the draw of the aforesaid bridges after the operator of such bridge has commenced to give the signal for swinging or opening the bridge, shall be deemed guilty of an offense and shall be liable to a fine of not more than $100 nor less than $25 for each and every such offense, or to imprisonment in the house of correction of Milwaukee county for not more than 30 days, in the discretion of the court.
