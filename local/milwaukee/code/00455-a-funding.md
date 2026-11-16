@@ -1,0 +1,3 @@
+# a. Funding.
+
+See that all amounts specified in this section to be applied to the annuity and benefit fund herein provided for, from any source, are collected and applied to such fund. It shall see that the various sums to be deducted from the salaries of the various firefighters concerned are deducted and that such sums are paid into said fund, and that the various sums to be contributed by the city are so contributed and are received into said fund, and that any revenue in the form of interest upon moneys invested or upon moneys due to said fund is received and placed in said fund, and that all other moneys which should accrue to said fund are collected and paid into it. (S. 1, Sub. 7, intro. par. and a, Ch. 423, L. 1923.)
