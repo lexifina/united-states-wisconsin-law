@@ -1,0 +1,5 @@
+# least one week after the initial letter being sent to the owner or operator of a building open to the public, the health department may attempt to follow up with such owner or operator with additional outreach either in person, over the phone or virtually with such owner or operator to discuss such owner or operator's responsibilities hereunder and develop strategies for compliance.
+
+c. If the health department receives a third complaint that any owner or operator of a building open to the public permits a person to violate sub. 1 in his or her building open to the public after the health department has performed all outreach under par. b, the health department may conduct an onsite visit of the building open to the public. If a violation of sub. 1 is observed during such visit, the health department may submit a written statement attesting to the observed violation to the license division of the city clerk's office. The attestation shall be added to the owner or operator's license renewal application.
+
+d. The health department may handle any complaints subsequent to the third in accordance with par. c.
