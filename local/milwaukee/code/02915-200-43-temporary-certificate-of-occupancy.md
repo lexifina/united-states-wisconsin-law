@@ -1,0 +1,3 @@
+# 200-43. Temporary Certificate of Occupancy
+
+A temporary certificate of occupancy may be issued by the commissioner of neighborhood services for the temporary occupancy and use of any building, structure or premises or part thereof, prior to the completion of the same and the issuance of a final certificate of occupancy, provided that such occupancy or use would not jeopardize life, health or property. The commissioner of neighborhood services is authorized to require whatever temporary precautionary measures over and above any code requirements to safeguard the public as a condition of the issuance of a temporary certificate of occupancy.
