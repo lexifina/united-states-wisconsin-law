@@ -1,0 +1,5 @@
+# 200-36. Restriction on New Construction.
+
+Whenever the boundaries of a proposed project area have been designated by a redevelopment authority and submitted to the common council, and whenever the common council has adopted a resolution declaring such area to be blighted area in need of blight elimination, slum clearance or urban renewal project, under s. 66.1333(6)(b)1, Wis. Stats., the common council may, as part of the resolution so declaring or by separate resolution adopted by 2/3 vote, provide that no new construction shall be permitted within any such area pending the further study, preparation, processing and development of the proposed project. The restriction shall remain in force for an initial period of 6 months from its imposition. If study, preparation, processing or development of the project are actively continuing upon the expiration of the initial or any renewal period, the restriction may be successively renewed by like resolutions for like periods. While the restriction remains in force, no agency, board, or commission may authorize any new construction contrary to the terms of the restrictions,
+
+---
