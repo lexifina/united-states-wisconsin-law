@@ -1,0 +1,3 @@
+# 4. MISUSE OF INFORMATION.
+
+No official or other city employee may intentionally use or disclose information gained in the course of or by reason of his or her official position or activities in any way that could result in the receipt of anything of value for himself or herself, for his or her immediate family, or for any other person, if the information has not been communicated to the public or is not public information. This provision shall not be interpreted to prevent such official or other city employee from reporting violations of this chapter or other illegal acts to the proper authorities.
