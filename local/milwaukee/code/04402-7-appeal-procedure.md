@@ -1,0 +1,5 @@
+# 7. APPEAL PROCEDURE.
+
+a. Whenever any street lighting cost-recovery special charge is imposed in accordance with this section, and the person required to pay the charge feels aggrieved as a result of the imposition or collection of the charge, the aggrieved person shall pay the charge when the charge shall become due, but shall pay it under protest. Within 20 days following the payment, the aggrieved person may file with the commissioner of public works a complaint to the effect that the person is aggrieved by the imposition and collection of the street lighting cost-recovery special charge, his or her specific reasons for objection, and the amount of the overcharge complained of.
+
+b. If, upon review by the commissioner of public works, it is determined that all or any part of any street lighting cost-recovery special charge paid under protest is not just or reasonable, the commissioner shall institute necessary procedures for a refund. If any person feels aggrieved by the determination of the commissioner, the person may file a complaint with the administrative review board of appeals, pursuant to s. 320-11.
