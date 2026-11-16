@@ -1,0 +1,3 @@
+# 2. OPERATING 2 OR MORE ABREAST.
+
+Persons riding bicycles or electric personal assistive mobility devices may ride 2 abreast in a single lane if the flow of traffic is not impaired, and may ride 2 or more abreast in a substandard width lane if the lane does not allow for safe passing of a single bicycle or electric personal assistive mobility device by an automobile. Persons may ride 2 abreast on a roadway in which 2 or more lanes permit traffic in the same direction but shall ride within a single lane. Persons may ride 2 or more abreast upon any path, trail, lane or other way set aside for the exclusive use of bicycles or electric personal assistive mobility devices including roadways temporarily set aside for racing, touring or similar permitted events.
