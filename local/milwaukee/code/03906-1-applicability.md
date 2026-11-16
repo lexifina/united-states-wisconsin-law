@@ -1,0 +1,5 @@
+# 1. APPLICABILITY.
+
+a. The standards in this section shall apply to all uses and buildings that do not conform to the provisions of this chapter or with s. 87.30, Wis. Stats., ss. NR 116.12 to 14, Wis. Adm. Code, or 44 CFR 59-72, national flood insurance program. These standards shall apply to all modifications or additions to any nonconforming use or structure and to the use of any structure or premises which was lawful before the effective date of this subchapter or any amendment thereto. A party asserting existence of a lawfully established nonconforming use or structure has the burden of proving that the use or structure was compliant with the floodplain zoning regulations in effect at the time the use or structure was created.
+
+b. As permit applications are received for additions, modifications or substantial improvements to nonconforming buildings in the floodplain, the department of neighborhood services shall develop a list of those nonconforming buildings, their present equalized assessed values, and the costs associated with changes to those buildings.
