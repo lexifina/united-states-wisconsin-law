@@ -1,0 +1,3 @@
+# 17-04.5. Commissioner: to Designate a Special Deputy.
+
+The commissioner may designate as a special deputy health commissioner a competent person within his or her office, with the qualifications to lead a level III local health department as set forth in s. 251.06, Wis. Stats., to act for and in his or her stead in specified matters. Such a designation shall be in writing and copies filed in the city clerk’s office setting forth the specific acts the special deputy is authorized to perform in the name of the commissioner. Such authority may be revoked and amended in the same manner. Within the scope of his or her specified authority, the special deputy may perform any and all acts required by law of the health commissioner.
