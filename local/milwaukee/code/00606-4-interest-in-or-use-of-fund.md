@@ -1,0 +1,3 @@
+# 4. INTEREST IN OR USE OF FUND.
+
+Except as herein provided no member of the board and no employee of the board shall have any interest, direct or indirect, in the gains or profits of any investment made by the board. No member of the board or employee thereof shall directly or indirectly, for himself or as an agent, in any manner use the funds or deposits of the retirement system except to make such current and necessary payments as are authorized by the board; nor shall any member or employee of the board become an endorser or surety or in any manner an obligor for moneys loaned by or borrowed from the board.
