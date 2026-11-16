@@ -1,0 +1,3 @@
+# 2. GENERAL POLICY STATEMENT.
+
+Section 18-06-2 of the city charter provides that whenever a department is reimbursed for materials or services furnished and the funds so received are not by law credited to some particular fund, the department may spend money so received for the same purpose for which the money was originally appropriated in the budget. Section 925-130a, Wis. Stats. (1919), provides authority for temporarily funding such reimbursable expenditures. In accordance with s. 925-130a, Wis. Stats. (1919), general city funds may be temporarily transferred to a special purpose account, reimbursable services advance fund, in anticipation of estimated revenues to be applied to such fund.
