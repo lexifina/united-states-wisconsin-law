@@ -1,0 +1,3 @@
+# 9. PRIVATE OR PUBLIC RESIDENTIAL PROPERTY, ETC.
+
+Loiters in or on private or public residential property in residential neighborhoods. As used in this subsection, “loiter” means to, without just cause, linger, remain in or on private or public residential property, or to remain upon the property immediately adjacent thereto after being asked to leave by the owner or person entitled to possession or in control thereof, or where No Loitering signs are posted. No arrest shall be made for a violation of this subsection unless the arresting officer first affords such persons an opportunity to explain such conduct, and no one shall be convicted of violating this subsection if it appears at trial that the explanation given was true and disclosed a lawful purpose.
