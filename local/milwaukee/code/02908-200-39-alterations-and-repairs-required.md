@@ -1,0 +1,3 @@
+# 200-39. Alterations and Repairs Required.
+
+When any of the structural members of any building, structure or equipment have deteriorated from any cause whatsoever to an extent equal to or greater than 25% of their required strength, the owner of such a building, structure or equipment shall cause such structural members to be restored to their required strength; failing in which, the building, structure or equipment shall be considered a menace to public safety and shall be ordered vacated and thereafter no further occupancy or use of the same shall be permitted until the regulations of this code are complied with.
