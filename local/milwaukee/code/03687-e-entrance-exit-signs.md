@@ -1,0 +1,3 @@
+# e. Entrance/Exit Signs.
+
+Entrance and exit signs shall be permitted provided the display area of such signs does not exceed 6 square feet and a business name or advertising does not occupy more than one-third of the display area. Such signs shall be excluded when calculating the total display area of signs on a premises. If an entrance or exit sign exceeds 6 square feet in area, or if a business name or advertising occupies more than one-third of the display area, the portion of the sign in excess of 6 square feet or the portion containing a business name or advertising, respectively, shall be included in the calculation of total display area of signs on the premises.
