@@ -1,0 +1,3 @@
+# 295-1001. Overlay Zone Purposes.
+
+Overlay zones are intended to identify areas of the city that have unique qualities requiring special treatment or locations where special approaches to development may be warranted. Overlay zone designations are intended to protect these areas from incompatible development or to establish development standards which will ensure that new developments will not adversely affect surrounding areas. Overlay zones may add new standards over and above those of any base or underlying zoning district except a planned development district. They may also alter the standards of any base zoning district except a planned development district.
