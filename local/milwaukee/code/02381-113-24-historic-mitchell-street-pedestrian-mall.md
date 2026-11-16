@@ -1,0 +1,5 @@
+# 113-24. Historic Mitchell Street Pedestrian Mall.
+
+1. CREATED; AREA; LOCATIONS. In accordance with s. 66.0905, Wis. Stats., a pedestrian mall is established in the following area, a portion of the east-west 20-foot wide alley, in the block bounded by West Historic Mitchell Street, South 10th Street, West Lapham Boulevard, and South 9th Street, more particularly described as follows: All that part of the east-west 20-foot wide alley as presently laid out in Block 142 of L.W. Week’s Subdivision, a recorded subdivision, in the Northwest 1/4 of Section 5, Township 6 North, Range 22 East, in the City of Milwaukee, County of Milwaukee, State of Wisconsin, lying between the west line of South 9th Street extended and a line 64.00 feet east of and parallel to the east line of South 10th Street extended. The designated area shall be limited to pedestrian and bicycle-friendly users and to emergency, maintenance, utility and mass transit related vehicles.
+
+2. MAP ON FILE. A map of the pedestrian mall area described in sub. 1 is on file with the city clerk.
