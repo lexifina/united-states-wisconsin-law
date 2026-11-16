@@ -1,0 +1,3 @@
+# b-2-c. Type A Wall Signs; Lighting.
+
+Only individual letters or symbols may be internally illuminated. Pin-set letters may be internally back-lit. A carved entablature-type sign, individual-letter sign or board sign may be externally illuminated by a focused spotlight or goose-neck-type fixture so that illumination does not create glare or excess light spill beyond the wall on which the sign is mounted. Where an opaque metal face plate is used in a cabinet-type box, internal illumination may only glow through cut-out letters and symbols. Decorative lighting elements, such as halo-lit layers of the mounting cabinet, and other decorative individual lights, such as perimeter lights, are permitted.
