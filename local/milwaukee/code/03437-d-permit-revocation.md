@@ -1,0 +1,3 @@
+# d. Permit Revocation.
+
+The commissioner may revoke any permit issued under this subsection for violation of any permit conditions. Violation of any conditions of a permit issued under this subsection shall constitute a violation of this section. The notice revoking a permit shall be served on the permittee and posted upon the premises to which the permit applies. After the notice is served and posted, the permit which has been revoked shall be void and no person may proceed with any further tree removal or site disturbance activities within the primary environmental corridor on the premises. Before any tree removal or site disturbance activities are resumed, a new permit shall be procured.
