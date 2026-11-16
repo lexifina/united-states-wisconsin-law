@@ -1,0 +1,3 @@
+# 246-27. Severability.
+
+The provisions of this chapter are severable. If any provision of this chapter is held to be invalid or unconstitutional, or if the application of any provision of this chapter to any person or circumstance is held to be invalid or unconstitutional, such holding shall not affect the other provisions or applications of this chapter which can be given effect without the unconstitutional provision or application. It is declared the intent of the common council that this chapter would have been adopted had any invalid or unconstitutional provisions or applications not been included herein.
