@@ -1,0 +1,5 @@
+# 6. AUTHORITY.
+
+The lots, parts of lots or parcels of land fronting or abutting the aforesaid improvements shall be chargeable with the payment of the cost of the same to the extent of the benefit, which in the opinion of the commissioner of or board of public works, will actually accrue to the owner of such lots, parts of lots or parcel of land in consequence of such improvements. And the commissioner of or board of public works of such city shall have the same authority over such improvements, and the lots and lands fronting thereon, and over the navigable rivers and other navigable waters of such city as he or they now have in such cities over streets and lots or lands fronting thereon, and shall be governed by the same rules in respect thereto as in cases of improvement of streets, so far as applicable and not in conflict with this act, except that no exemption from liability for the payment of benefits for street improvements shall apply to dock improvements. (S. 6, Ch. 103, L. 1911.)
+
+---
