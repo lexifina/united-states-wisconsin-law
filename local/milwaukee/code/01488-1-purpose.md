@@ -1,0 +1,3 @@
+# 1. PURPOSE
+
+The common council finds that the overcrowding of licensed establishments constitutes a serious risk of harm, injury or death, that overcrowding may also be detrimental to the character and well-being of the surrounding neighborhood, including traffic and parking patterns in that neighborhood, and that these risks and detrimental impacts increase with each person over the established occupancy limit for an establishment. The purpose of this section is to require the clear and accurate posting of occupancy limitations and to enforce occupancy limitations so as to assure the health, safety and welfare of the public and of persons employed by licensed establishments with occupancy limitations.
