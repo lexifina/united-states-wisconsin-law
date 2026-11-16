@@ -1,0 +1,5 @@
+# 2. DEFINITIONS.
+
+a. “Unlawful assembly” means an assembly which consists of 3 or more persons and which causes such a disturbance of public order that it is reasonable to believe that the assembly will cause injury to persons or damage to property unless it is immediately dispersed. An “unlawful assembly” includes an assembly of persons who assemble for the purpose of blocking or obstructing the lawful use by another person, or persons of any private or public thoroughfares, property or positions of access or exit to or from any private or public building, or dwelling place, or any portion thereof and which assembly does in fact so block or obstruct the lawful use by any other person, or persons of any such private or public thoroughfares, property or any position of access or exit to or from any private or public building, or dwelling place, or any portion thereof.
+
+b. “Person participating in an unlawful assembly involving motor vehicles” includes any person who acts in a manner contributing to or promoting the disturbance of public order in an unlawful assembly involving 3 or more motor vehicles.
