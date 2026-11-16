@@ -1,0 +1,3 @@
+# 2. INSURANCE REQUIRED.
+
+No license shall be granted unless the applicant has filed with the city clerk a public liability insurance policy in the sum of at least $5,000 or a proper certificate showing such policy to be in force, conditioned among other things, that the person shall pay any and all damages which may happen to any tree, pavement, street, or sidewalk or to any utility pole or to any other property belonging to the city, whether the damage shall be inflicted by the person or his or her employees or workers, and conditioned also that the person shall save and indemnify and keep harmless the city against all liability, judgments, costs, and expenses which may in any way accrue against the city in consequence of the granting of the license.
