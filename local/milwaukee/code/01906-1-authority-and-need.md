@@ -1,0 +1,3 @@
+# 1. AUTHORITY AND NEED.
+
+The commissioner of public works is authorized and directed to establish such temporary traffic control measures as may be required as a result of street, bridge, viaduct, expressway, or utility construction projects, or any other project which requires temporary traffic controls. Such temporary measures shall include, but are not limited to, the establishment of temporary public transit routes; one-way streets and alleys; turn prohibitions; parking, speed, and trucking regulations; the installation of traffic control signals and stop signs, the painting of pavement markings; and the barricading of streets.
