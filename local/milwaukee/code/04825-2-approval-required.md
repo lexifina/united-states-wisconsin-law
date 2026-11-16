@@ -1,0 +1,3 @@
+# 2. APPROVAL REQUIRED.
+
+In recommending to the common council the fixing of salaries of positions, the committee on finance and personnel shall certify that the titles of such positions have been approved by the city service commission or the board of the redevelopment authority of the city of Milwaukee and that the positions have been properly classified. No title so prescribed shall be changed except on recommendation of the city service commission or the board of the redevelopment authority of the city of Milwaukee and approval or disapproval by the committee on finance and personnel whose report shall be submitted to the common council for final action.
