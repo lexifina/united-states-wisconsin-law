@@ -1,0 +1,3 @@
+# 1. ESTABLISHED.
+
+There is established a city-wide accrued time-off donor program administered by the department of employee relations to provide income protection to eligible employees who have exhausted all accrued time off and are suffering from a serious health condition as defined under the federal family and medical leave act and are unable to work full-time or to eligible employees who have exhausted all accrued time-off with immediate family members who are suffering from a serious health condition as defined under the federal family and medical leave act. "Immediate family" in this section means a spouse, registered domestic partner as provided in s. 350-245, child or step-child.
