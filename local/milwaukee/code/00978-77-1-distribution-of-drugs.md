@@ -1,0 +1,7 @@
+# 77-1. Distribution of Drugs.
+
+1. **NOT TO BE THROWN ON STREET, ETC.** It is made unlawful for any person, firm or corporation, or for any officer, member, agent, servant or employe of any firm or corporation to leave, place, throw, deposit or distribute any sample packages of any patent or proprietary medicine, or any preparation, pill, tablet or drugs, or compounded drug whatsoever in or upon any lot, doorstep, private dwelling house, public building, store or office building, or to deliver to any child under the age of 15 years, when not accompanied by an adult, any patent or proprietary medicine, or any preparation, pill, tablet or drug, or compounded drug whatsoever, or to place, throw, deposit or distribute any sample packages of any patent or proprietary medicine, or any preparation, pill, tablet or drug, or compounded drug whatsoever, in or upon any sidewalk, highway or other public place or park within the limits of the city.
+
+2. **PENALTY.** Every person, firm or corporation, and every officer, member, agent or servant of any firm or corporation who shall violate this section shall, on conviction thereof, be punished by a fine of not less than $1 nor more than $50 together with the costs of the action, and in default of payment thereof shall be imprisoned in the house of correction of Milwaukee county for not less than 30 days nor more than 90 days in the discretion of the court.
+
+---
