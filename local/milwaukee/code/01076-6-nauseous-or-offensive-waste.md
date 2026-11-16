@@ -1,0 +1,3 @@
+# 6. NAUSEOUS OR OFFENSIVE WASTE.
+
+Liquid, manure, and other offensive or harmful waste. All liquid, hazardous or toxic waste, and certain nauseous or offensive waste shall be stored separately from all other waste in approved containers. Such containers shall be clearly labeled, rodent resistant, nuisance free, safe and secured to prevent access by the public, or as otherwise provided in the rules of the commissioner and not contrary to any order from the commissioner of health or the commissioner of neighborhood services. Such waste shall be considered commercial waste, and need not be collected by the department.
