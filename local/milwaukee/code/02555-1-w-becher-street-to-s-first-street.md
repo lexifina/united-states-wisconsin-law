@@ -1,0 +1,3 @@
+# 1. W. BECHER STREET TO S. FIRST STREET
+
+Beginning at a point on the right bank of the Kinnickinnic River in the former north line of W. Becher street south 89 degrees, 42 minutes, 19 seconds west, 665.70 feet from the northeast corner of S. First and E. Becher streets; running thence north 00 degrees, 29 minutes, 47 seconds west, 448.54 feet to a point; running thence north 81 degrees, 20 minutes, 06 seconds east, 609.85 feet to a point on the west line of S. First street; running thence south 89 degrees, 00 minutes, 20 seconds east, 76.00 feet to a point on the east line of S. First street distant north 00 degrees, 59 minutes, 40 seconds east, 535.74 feet from the northeast corner of S. First and E. Becher streets.
