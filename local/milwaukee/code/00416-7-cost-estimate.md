@@ -1,0 +1,3 @@
+# 7. COST ESTIMATE.
+
+Between September 15 and October 1 of each year, the commissioner of public works shall transmit to the common council a separate estimate for each superlighting district of the cost of providing for said district the superlighting facilities during the next calendar year. Unless the common council shall by resolution establish, for any superlighting district, the cost at a different figure than that estimated by the commissioner of public works, the estimate of the commissioner shall fix the cost to be charged for the superlighting facilities during the ensuing calendar year.
