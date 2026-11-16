@@ -1,0 +1,3 @@
+# 350-233. Extent of Application for Specifications for Personnel Service.
+
+The specifications for personnel service shall apply in their entirety to all offices and employments in the city service to be filled after this chapter takes effect and shall not affect present civil service employees except as herein provided. The specifications for personnel service shall not in themselves be construed to define, or prescribe the organization or procedure under which employees shall work, or to limit or restrict the responsible administrative officials in exercising supervision or assigning such other duties as may be necessary in case of emergency.
