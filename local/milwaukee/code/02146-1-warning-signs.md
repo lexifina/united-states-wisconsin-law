@@ -1,0 +1,3 @@
+# 1. WARNING SIGNS.
+
+It shall be unlawful for any person to enter upon or remain on the government breakwater, known as government pier, located in the McKinley beach area at the point where E. Brady Street extended east intersects the shore of Lake Michigan, at such times as warning signals or signs are displayed at or near the entrances indicating admission onto the breakwater as closed to all persons. Such warning devices shall consist of a red light, the sounding of a siren, or the posting of a sign at or near the entrances to the government breakwater. Nothing contained in this section shall be construed as to interfere with interstate commerce or with the federal government’s paramount right to the use of said government breakwater.
