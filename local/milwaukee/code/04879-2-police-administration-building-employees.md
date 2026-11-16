@@ -1,0 +1,3 @@
+# 2. POLICE ADMINISTRATION BUILDING EMPLOYEES.
+
+Unless stated otherwise in a certified collective bargaining agreement while it is in force and in effect, employees assigned to the police administration building shall be reimbursed for parking. The reimbursement shall not exceed the actual monthly costs paid for by the employee. To be eligible for reimbursement, the employee shall submit all parking receipts to the police department administration. Receipts for parking paid by the month shall be submitted by the 15th of the current month. Receipts for parking paid by the day shall be submitted by the 5th of the following month.
