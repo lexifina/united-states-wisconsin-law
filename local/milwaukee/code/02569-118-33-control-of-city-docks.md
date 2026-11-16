@@ -1,0 +1,17 @@
+# 118-33. Control of City Docks.
+
+1. USE OF CITY DOCKS, ETC. The municipal port director, or the chief of police at the request of the port director, is authorized and directed to give such orders or directions, including the posting of appropriate signage prohibiting unauthorized use, as he or she shall deem proper and necessary to prevent the use of any street-end or alley-end wharves and docks which are owned or controlled by the city of Milwaukee by any boat, vessel or other craft belonging to any person, firm or corporation, excepting the use thereof by any person, firm or corporation to whom a lease or license for such wharves or docks may be granted by the proper city authorities under s. 118-47 or the use of any wharf or dock which is designated by resolution of the common council for transient use between the hours of 6 a.m. and 12 p.m. and subject to such further restrictions as may be imposed by the common council. The municipal port director or chief of police may order the removal at any time from said wharves and docks of any boat, vessel or other craft.
+
+1.5. LONG-TERM USE OF CITY DOCKS OR DOCKWALLS.
+
+a. Unauthorized Use Prohibited. No person having in his or her charge or control any boat, vessel or other watercraft shall secure, or permit to be secured, in one place the boat, vessel or watercraft to any dock or dockwall in the navigable waters of the city which is owned or controlled by the city for more than 24 hours.
+
+b. Exception. This subsection shall not apply to any dock or dockwall under the jurisdiction and control of the board of harbor commissioners.
+
+c. Adverse Weather Conditions. Whenever a small craft warning is issued for Lake Michigan, the time during which the warning is in effect shall not be included when determining whether any boat, vessel or other watercraft is in violation of par. a.
+
+d. Enforcement by Police. The chief of police is authorized to enforce the prohibition of par. a and may issue a citation to the master, owner or other person, or any officer, manager, or agent of any corporation, having in his or her charge or control any boat, vessel or other watercraft found to be in violation of par. a.
+
+e. Penalty. Any master, owner or other person, or any officer, manager or agent of any corporation, having in his or her charge or control any boat, vessel or other watercraft found to be in violation par. a of shall, for each offense or conviction thereof, be liable for a penalty of not less than $100 nor more than $500 together with the costs of prosecution, and in default of payment shall be imprisoned as provided by law. Every 24-hour day of violation of par. a shall constitute a separate offense.
+
+2. PENALTY. Any master or owner or other person or any officer, manager or agent of any corporation having in charge or in his or her control any boat, vessel or other craft, excepting the person, firm or corporation expressly excepted in sub. 1, who shall neglect or refuse to comply with any order or directions of the municipal port director or chief of police authorized by this section, shall for each offense on conviction thereof be liable for a penalty of not less than $100 nor more than $500, or in default of payment thereof not less than 4 nor more than 20 days imprisonment in the house of correction of Milwaukee county; and each and every day of 24 hours for which such neglect or refusal shall continue shall be deemed as a separate offense.
