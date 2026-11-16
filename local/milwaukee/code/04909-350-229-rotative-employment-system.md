@@ -1,0 +1,9 @@
+# 350-229. Rotative Employment System.
+
+1. ESTABLISHED. The city service commission is authorized and directed, subject to approval by the common council, to establish a system of rotative service, rotative lay-offs, staggered employment, furloughs without pay, shortened work days, and part time work for all positions in the classified service of all departments, bureaus, boards and commissions where there has been staff reduction due to budget reductions or operating economies and where there are several persons holding positions of the same title or positions in which the duties may be performed efficiently by persons having different titles in the judgement of the head of the department, bureau, board or commission, and of the city service commission.
+2. AUTHORITY. The city service commission shall establish such systems upon the request of the common council, or upon the request of the head of the department, bureau, division, board or commission, and after a public hearing, notice of which shall be given to all employees who might be affected by the decision.
+
+A full statement of any action of the commission in exercising this authority, together with a list of the positions and employees affected, shall be included in its minutes. The commission is also authorized to revoke or modify its action in the same manner as it was originally exercised.
+
+3. SERVICE RATING, ETC. Nothing in this section shall be construed to prevent the establishment of a system of service ratings, or to limit the right of discharge, suspension, discipline or appeal.
+4. COMPENSATION, ETC. Incumbents of positions placed upon a rotative, part time, shortened work day or staggered schedule of work, the compensation of which is fixed by ordinance or resolution upon a daily, monthly or annual basis, shall be paid a proportionate share of such salary or wage.
