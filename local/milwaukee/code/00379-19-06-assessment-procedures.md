@@ -1,0 +1,3 @@
+# 19-06. Assessment Procedures.
+
+Assessors, in the listing, assessment and valuation of real and personal property liable to taxation, and in the review, equalization and correction of their assessments, shall proceed in the manner prescribed by the general laws of the state, except as otherwise provided in this act, [Ch. 401, L. 1907]. Where there are buildings upon any lot or parcel of land the value of the same shall be set forth in a separate column. The assessors may, if they deem it advisable, assess any lot or tract of land in such parcels or such subdivisions as they may deem proper, but it shall not be necessary to enter the name of the owner opposite to any tract or parcel of land. (S. 4, Ch. 401, L. 1907.)
