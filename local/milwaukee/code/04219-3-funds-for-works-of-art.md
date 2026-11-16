@@ -1,0 +1,5 @@
+# 3. FUNDS FOR WORKS OF ART.
+
+a. Estimate. All city departments shall include in those estimates of necessary construction expenditures and all requests for authorizations or appropriations for projects as defined an amount for works of art not to exceed one percent of the total cost of any such construction project as estimated in the capital improvements program for the year in which such estimate or request is made. If the source of funding or other appropriate law with respect to any particular project precludes art as an object of expenditure of funds, the amount of funds so restricted shall be excluded from the total project cost in making the aforesaid calculation.
+
+b. Separate Account. All appropriations for works of art arising from the common council’s authorization of those construction projects in the capital improvements program shall be so noted in the responsible agency’s program and such appropriations shall be deposited in a separate capital revenue account known as the municipal arts fund which is herewith established by this section, together with such other funds as the common council may appropriate for works of art.
