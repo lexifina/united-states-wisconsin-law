@@ -1,0 +1,3 @@
+# d. Appointed Public Officials.
+
+In addition to the normal sick leave benefits to which employees are entitled under this section, public officials appointed under s. 62.51, Wis. Stats., shall be credited with a special sick leave account of 30 sick leave days. This special account shall be available for use until such time as 30 regular sick leave days have accrued in the normal sick leave account. As normal sick leave account days accrue, the special sick leave account shall be reduced accordingly. Unused days in the special sick leave accounts shall not be considered in the computation of any applicable benefits, including pension benefits, retirement health insurance benefits, terminal leave benefits or sick leave incentive pay benefits.
