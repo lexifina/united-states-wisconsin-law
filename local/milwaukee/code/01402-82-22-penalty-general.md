@@ -1,0 +1,3 @@
+# 82-22. Penalty, General.
+
+Any persons or corporation who shall violate any of the provisions of this chapter for which a specific penalty is not hereinbefore imposed shall upon conviction thereof be punished by a fine of not less than $10 nor more than $500 for each offense, and in the default of payment thereof shall be imprisoned in the house of correction of Milwaukee county for not less than 10 nor more than 90 days. Any person convicted of the violation of any section of this chapter for which a specific penalty is provided in said section shall upon default of payment of such fine or penalty be imprisoned in the house of correction of Milwaukee county for not less than 10 nor more than 90 days. (File #48-2622, Feb. 14, 1949.)
