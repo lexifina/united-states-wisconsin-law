@@ -1,0 +1,3 @@
+# 12. STOPPING OF VEHICLES IN VARIOUS RESTRICTED PARKING ZONES.
+
+Permittees may stop in the following restricted parking zones to engage and disengage passengers and their baggage: in a loading zone; in an alley in a business district; within 10 feet of a fire hydrant, unless a greater distance is indicated by an official traffic sign; within 4 feet of the entrance to an alley of a private road or driveway; closer than 15 feet to the near limits of a crosswalk upon any portion of a highway where, and at the time when parking is prohibited, limited or restricted by official traffic signs. All such business shall be performed without any unnecessary delay.
