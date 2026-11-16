@@ -1,0 +1,7 @@
+# 9. GENERAL POLICY STATEMENTS.
+
+a. Indirect costs shall be included as a grantor participating cost when permissible under the grant regulations. The decision to exclude indirect costs from grant or participating costs shall rest with the common council.
+
+b. The community development grants administration was authorized and directed to coordinate the implementation of activities conducted as a part of the city of Milwaukee’s community development plan by resolution file number 74-92-e, adopted on October 8, 1974. In conjunction with these responsibilities, the community development grants administration developed procedural guidelines for the community development block grant program which were adopted by common council resolution 74-92-5v on April 10, 1979. These guidelines shall remain in effect with the exception of the line in section V(A) referring to capital improvements guidelines. The department of administration or its successor shall continue to provide guidelines for the community development block grant program provided that any changes to the guidelines are approved by the city comptroller and any other interested city department prior to their submission to the common council. This is to insure that the provisions of this section are followed as much as practicable.
+
+c. The city comptroller in cooperation with the department of administration shall develop procedural instructions after consultation with affected city departments to implement the provisions of this section.
