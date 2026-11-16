@@ -1,0 +1,3 @@
+# Toxic and Hazardous Substances 66—(HISTORY)
+
+3. **SPECIAL SIGNAGE.** Any person who sells pavement sealcoat products shall prominently display, in the area where such pavement sealcoat products are sold, a notice that contains the following language: “The application of coal tar sealcoat products and high PAH sealant products on driveways, parking lots, playgrounds, and all other paved surfaces in the City of Milwaukee is prohibited by section 66-31 of the Milwaukee Code of Ordinances. Coal tar is a significant source of polycyclic aromatic hydrocarbons (PAHs), a group of organic chemicals that can be carried by storm water and other runoff into the City of Milwaukee’s lakes and streams. PAHs are an environmental concern because they are toxic to aquatic life.”
