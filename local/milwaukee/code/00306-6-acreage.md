@@ -1,0 +1,3 @@
+# 6. ACREAGE.
+
+Irrespective of other provisions herein the deferral of payments of assessments shall not apply to any singularly owned parcel of land unless the same is either 2-1/2 acres or larger in area or said parcel has 330 or more feet of frontage on such water pipe, storm or sanitary sewer. Whenever any parcel on which a special assessment has been deferred is divided by sale or otherwise into parcels of separate ownership, or platted, or whenever any connection is made to the water pipe, storm or sanitary sewer and such facility used in connection with the property, the assessment shall become due and be placed on the first tax roll following the division or connection.
