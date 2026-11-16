@@ -1,0 +1,3 @@
+# 6. USE OF PARKING METERS.
+
+The operator of every vehicle, upon entering a parking meter space adjacent to which a parking meter or space number is located shall deposit into the single-space meter or a multi-space meter nearby the proper coin or coins of the United States, or MasterCard or Visa debit or credit cards as required by the directions on the meter and to remove his or her vehicle therefrom prior to the expiration of the maximum legal parking time of the parking meter zone. Adding an additional payment in excess of the maximum time limit designated for a particular space is prohibited.
