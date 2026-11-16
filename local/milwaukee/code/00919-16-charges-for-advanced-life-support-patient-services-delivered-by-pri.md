@@ -1,0 +1,3 @@
+# 16. CHARGES FOR ADVANCED LIFE SUPPORT PATIENT SERVICES DELIVERED BY PRIVATE PROVIDERS.
+
+Whenever a certified provider performs an advanced life support conveyance under the agreement, the certified provider is authorized to charge the same rates as established for the fire department, pursuant to sub. 17-a and b. When performing an advanced life support, certified providers are authorized to charge the same ancillary charges established for the fire department under sub. 17-c and d. These charges shall in no way be construed so as to circumvent the role of the fire department as the designated responder to advanced life support service calls.
