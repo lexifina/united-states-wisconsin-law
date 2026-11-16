@@ -1,0 +1,5 @@
+# 1. DEFINITIONS. In this section:
+
+a. "Household income" means the gross income of the applicant and the applicant's spouse, including all income reported for state income tax purposes as well as social security, veteran's benefits and pensions, other pensions and annuities, interest on securities, worker's compensation, support payments, aid to families with dependent children, federal food stamps, general relief, supplemental security income, scholarships, fellowships or any other source of financial compensation.
+
+b. "Special assessment" means any assessment levied against real property for the purpose of defraying part or all of the cost of a specific physical improvement which will benefit the property, including, but not limited to a new or reconstructed sidewalk, curb, gutter, sod, alley, driveway, sanitary sewer, water main or lateral. For purposes of this section this does not include special charges levied for, but not limited to, snow or weed removal, delinquent water accounts, benefit assessments under ch. 32, Wis. Stats., razing of condemned buildings, nuisance abatement or special privilege fees.
