@@ -1,0 +1,3 @@
+# b-1. At intersections or crosswalks on divided highways or highways provided with safety zones where traffic is controlled by traffic control signals or by a traffic officer, the operator of any vehicle shall yield the right-of-way to bicyclists who have started to cross the roadway from the center strip near curb or shoulder, from the center dividing strip, or in a safety zone in compliance with a green "Walk" signal.
+
+b-2. At intersections or crosswalks that are not controlled by traffic signals or a traffic officer, the operator of any vehicle shall yield the right-of-way to any person operating a bicycle in a manner consistent with the safe use of the crosswalk by pedestrians crossing the highway within a marked or unmarked crosswalk.
