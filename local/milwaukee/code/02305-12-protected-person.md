@@ -1,0 +1,3 @@
+# 12. PROTECTED PERSON
+
+means any individual intended to be protected from violations of prohibited discrimination under this chapter. This includes an individual’s sex, race, religion, color, national origin or ancestry, age, disability, lawful source of income, marital status, sexual orientation, gender identity or expression, victimhood of domestic abuse or sexual assault, protective hairstyle, past or present membership in the military service, HIV status, domestic partnership, genetic identity, homelessness, familial status, or an individual’s affiliation or perceived affiliation with any of these categories.
