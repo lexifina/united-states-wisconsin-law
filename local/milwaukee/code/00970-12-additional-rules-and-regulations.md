@@ -1,0 +1,3 @@
+# 12. ADDITIONAL RULES AND REGULATIONS.
+
+The department is authorized and directed to make such further and additional rules and regulations as may be necessary from time to time to assure the safety of the public and carry out the intent of this section, and such rules and regulations shall have the same force and effect as if specifically set forth in this section 30 days after the same have been promulgated by the department. A copy of all such rules and regulations shall be kept on file in the department and in the legislative reference bureau and copies shall be made available by the department to any person requesting the same.
