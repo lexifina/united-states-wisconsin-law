@@ -1,0 +1,3 @@
+# 115-26. License for Concrete Construction in the Public Way.
+
+Persons desiring to construct, reconstruct or alter any concrete driveway, sidewalk, curb and/or gutter, or hollow walk in the public way shall, before engaging in such work, make application to the commissioner for a license which shall be issued to the applicant therefore authorizing the licensee to engage in such work upon the payment of the license fee to the city treasurer in the amount required in s. 81-38, and upon filing with the commissioner a performance bond in accordance with s. 115-27, and an indemnity bond or in lieu thereof a certificate of insurance in accordance with s. 115-28.
