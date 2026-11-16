@@ -1,0 +1,3 @@
+# 8. UTILITY FUNDS.
+
+Any department charged by law with the construction, extension, operation and maintenance of a waterworks or lighting system or any public utility may spend money from the surplus revenue of such waterworks or lighting system or utility in addition to the sum specified in the budget when deemed necessary to maintain the service, upon being authorized so to do by a 3/4 vote of all the aldermen of the common council, specifying by resolution the purpose for which and the sum appropriated. Before any money shall be so expended a copy of the resolution authorizing it shall be certified to the comptroller.
