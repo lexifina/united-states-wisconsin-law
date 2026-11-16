@@ -1,0 +1,3 @@
+# 2. REPLACEMENT ALLOWANCE.
+
+Department members covered by this section shall be entitled to receive a clothing allowance of $450 per year. Payment made under this subsection shall be paid in December of the year in which they were earned. Pro rata adjustment to the nearest calendar month on the basis of length of service will be made for eligible employees serving less than a full calendar year. For purposes of prorating, an employee on the payroll for at least 14 days in a calendar month shall be entitled to receive the payment provided under this subsection for that calendar month. An employee on the payroll for less than 14 days in a calendar month shall not be entitled to receive payments provided under this subsection for that calendar month.
