@@ -1,0 +1,3 @@
+# a-2. Receptacles to be Secured.
+
+The owners or operators of shopping centers, commercial or business establishments are to secure all of their solid waste receptacles not meant for public or their patrons' use and which are located on their premises but outside of any building. If such solid waste receptacles are not secured, the owners or operators of such shopping centers, commercial or business establishments shall provide enclosures constructed so as to prevent ready access to such receptacles. Such enclosures located on the property shall further be constructed so that they shall provide a compatible and practical arrangement on the premises and surrounding area.
