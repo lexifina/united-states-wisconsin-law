@@ -1,0 +1,3 @@
+# 9. COMMISSIONER TO INSPECT.
+
+The commissioner of health shall examine the place or places where the ice is to be gathered, has been gathered or is manufactured, the methods of storing and transporting such ice, and shall examine or cause to be examined, from time to time, ice so sold or delivered, or to be sold and delivered. The commissioner of health shall, from time to time, make such reasonable rules and regulations governing the gathering, manufacturing, storing, delivering and transporting of ice as he may deem necessary or expedient to protect the public health. These rules shall be posted in at least three conspicuous places where the ice is gathered or manufactured.
