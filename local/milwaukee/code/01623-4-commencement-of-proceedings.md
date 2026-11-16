@@ -1,0 +1,3 @@
+# 4. COMMENCEMENT OF PROCEEDINGS.
+
+Suspension or revocation proceedings may be instituted by the licensing committee of the common council upon its own motion, or upon sworn written charges made and filed with the city clerk by the chief of police or upon a sworn written complaint filed with the city clerk by any city resident.
