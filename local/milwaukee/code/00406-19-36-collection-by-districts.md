@@ -1,0 +1,3 @@
+# 19-36. Collection by Districts.
+
+It shall be lawful for said common council, whenever it shall be for the convenience of the public to do so, to divide the city in two or more districts for the purpose of collecting taxes and to direct that the taxes upon real estate in each district, and upon personal property of owners residing in each district may be paid to and received by the treasurer or by a deputy at a particular place, either within said district or without said district, to be specified by the council and mentioned in the notice required to be published by the treasurer upon the receipt of the tax roll. All sales of real estate in case of nonpayment of taxes thereon, shall be made at the treasurer’s office as heretofore. (S. 2, Ch. 161, L. 1889.)
