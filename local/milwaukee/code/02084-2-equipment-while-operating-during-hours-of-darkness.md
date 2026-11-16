@@ -1,0 +1,3 @@
+# 2. EQUIPMENT WHILE OPERATING DURING HOURS OF DARKNESS.
+
+No person shall operate a bicycle on a highway, bicycle lane or bicycle way during hours of darkness unless the bicycle is equipped with, or the operator is wearing, a lamp emitting a white light visible from a distance of at least 500 feet from the front of the bicycle. The bicycle shall also be equipped with a red reflector that has a diameter of at least 2 square inches of surface area mounted on the rear and maintained in a manner to be visible from all distances from 50 to 500 feet to the rear of the bicycle when directly in front of lawful upper beams of headlamps on a motor vehicle. A red lamp or flashing amber light may be used, but shall not be a substitute for a rear reflector.
