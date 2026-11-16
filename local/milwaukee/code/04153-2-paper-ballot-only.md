@@ -1,0 +1,3 @@
+# 2. PAPER BALLOT ONLY.
+
+Such person shall then be given the right to vote but shall vote only by paper ballot. The election inspector upon receiving the voted ballot of such a voter shall, before depositing it in the ballot box, write on the back thereof the number of the voter corresponding to the voting list number kept at the election. The election inspector shall keep a list of the names and residences of the electors voting whose names are not on the registry list, attach the list thereto and return it together with all certificates to the board of election commissioners. These names shall then be added to the registry list if such voters are qualified at the time of revision.
