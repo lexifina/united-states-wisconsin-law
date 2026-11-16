@@ -1,0 +1,7 @@
+# 90-26. Restrictions on Unlicensed Persons Functioning as Class "D" Operators.
+
+1. "CLASS A" INTOXICATING LIQUOR RETAILER'S LICENSE. No person other than the licensee in any place operated under a "Class A" retailer's intoxicating liquor license shall sell or serve any intoxicating liquor unless he shall be under the immediate supervision of the licensee or a person holding an operator's license who shall be at the time of said sale or service upon said premises.
+
+2. CLASS "A" FERMENTED MALT BEVERAGE RETAILER'S LICENSE. No person other than the licensee shall sell fermented malt beverages in any place operated under a Class "A" fermented malt beverage retailer's license unless he or she possesses an operator's license, or unless he or she is under the immediate supervision of the licensee or a person holding an operator's license who is at the time of such service upon the premises.
+
+3. "CLASS B," CLASS "B" OR "CLASS C" RETAILER'S LICENSE. No person other than the licensee shall draw, remove or serve fermented malt beverages or intoxicating liquor in any place operated under a "Class B," Class "B" or "Class C" retailer's license to a customer for consumption on or off the premises where sold, unless he or she shall possess a Class "D" operator's license or a Class "B" manager's license, or unless he or she shall be under the immediate supervision of the licensee, or a person holding an operator's or manager's license who shall be at the time of such service upon said premises.
