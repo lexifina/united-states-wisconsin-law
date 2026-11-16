@@ -1,0 +1,5 @@
+# 115-33. Newspaper Stand Permits.
+
+1. TEMPORARY STANDS. The chief of police is authorized to issue permits for temporary newspaper stands to be maintained on the public street corners in the city which shall be used for the purpose of exhibiting for sale of magazines and/or Sunday or daily newspapers and magazines.
+
+2. REGULATIONS. Such stands shall be of uniform color as designated by the chief of police and shall contain no advertisement whatsoever, shall be constructed of steel, shall be at least 3 feet from a fire hydrant and shall have the following dimensions: width, 40 inches closed, 72 inches wide open; depth 40 inches; height 72 inches. Said stands are to have two sides, a back and a cover on top. The location of such temporary newspaper stands shall be determined by the commissioner and shall be removed at the discretion of the mayor, the commissioner, chief of police or common council. All applicants for permits shall show to the satisfaction of the chief of police that the Wisconsin statutes regulating street trade have been complied with.
