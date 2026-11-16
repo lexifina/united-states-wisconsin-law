@@ -1,0 +1,3 @@
+# 2. COMPLAINT.
+
+In construing the provisions of this section, only owners of vacant lots or vacant premises are deemed to be the proper person whose duty it shall be to comply with this section; where the real property consists of a single family residence or is solely used for business, the owner or occupant shall be deemed to be the proper person whose duty it shall be to comply with this section; and as to any other real property, the owner or any occupants, unless a person has been designated by the owner to be in charge of the premises and is residing thereon, are deemed to be the proper persons whose duty it shall be to comply with this section.
