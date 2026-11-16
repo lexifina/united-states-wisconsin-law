@@ -1,0 +1,3 @@
+# 4. UNEARNED TIME DEDUCTIBLE.
+
+Vacation taken before the full amount has been earned shall be considered time owed the city until it is earned. At the discretion of the department head, an employee may borrow up to 80 hours of vacation before it is earned provided that the total number of vacation hours he or she takes in that pay period year does not exceed the number of hours that the employee would earn in vacation in that pay-period year under sub. 3. In no case may an employee’s vacation account balance exceed 80 negative hours. Any employee who leaves the service of the city due to resignation, retirement, termination, discharge, layoff or death will have the compensation for vacation time owed the city deducted from the final paycheck.
