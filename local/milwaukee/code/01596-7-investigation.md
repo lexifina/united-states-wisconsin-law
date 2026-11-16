@@ -1,0 +1,5 @@
+# 7. INVESTIGATION.
+
+a. All applications shall be referred to the chief of police, the commissioner of neighborhood services and the commissioner of health, all of whom shall cause an investigation to be made and report their findings to the licensing committee of the common council. For an application for a “Class A” or “Class B” license for the sale of intoxicating liquor, the report of the commissioner of neighborhood services shall include a statement as to whether the main entrance of the premises is less than 300 feet from the main entrance of any church, school, day care center or hospital.
+
+b. The chief of police shall investigate each applicant as provided in s. 85-21-2. The chief of police shall also provide copies of any licensed premise synopsis reports relating to licensed premises previously located at the premises proposed for licensing as a Class “A,” “Class A,” Class “B,” “Class B” or “Class C” retail establishment during the 5-year period prior to the date of application.
