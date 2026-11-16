@@ -1,0 +1,3 @@
+# 214-11. Storing of Fuel in a Dwelling.
+
+The storing of any receptacle containing gasoline or white gas, or propane containers larger than 2.5 lbs. is prohibited within a dwelling, including basements, crawl spaces and attics. In this section, “receptacle” includes any tank or device attached to any equipment using an internal combustion engine as a source of power, including but not limited to lawnmowers, snowblowers, snowmobiles, chain saws and motorcycles. Private garages attached to or made part of a principal dwelling shall be exempt from this section when provided with a fire-resistive enclosure as set forth in ch. 240; however, the storing of fuel in receptacles in private attached garages shall be limited to not more than 10 gallons.
