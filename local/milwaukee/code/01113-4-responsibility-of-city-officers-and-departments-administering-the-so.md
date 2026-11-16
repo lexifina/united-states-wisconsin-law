@@ -1,0 +1,5 @@
+# 4. RESPONSIBILITY OF CITY OFFICERS AND DEPARTMENTS ADMINISTERING THE SOLID WASTE CHARGE.
+
+a. Superintendent of Water Works. The superintendent of water works shall be responsible, under the commissioner of public works, for the administration of the solid waste charge. The superintendent shall collect the charge and transmit the revenue therefrom to the city treasurer together with water and local sewerage revenues as received.
+b. City Treasurer. The city treasurer shall receive revenues from the solid waste charge and shall also collect delinquent accounts when such delinquent accounts have been placed on the tax roll as provided for in this section.
+c. City Comptroller. The city comptroller shall certify to the commissioner of assessments delinquent accounts to be placed on the tax roll, which shall be collected in the same manner as special charges under s. 66.0627, Wis. Stats. The comptroller shall keep separate accounts of all the funds, receipts and payments on account of said solid waste charge.
