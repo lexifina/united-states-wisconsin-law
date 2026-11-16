@@ -1,0 +1,3 @@
+# 62-17. Veterinarian to Report Animals and Birds with Diseases of Zoonotic Importance.
+
+Any person licensed as a veterinarian under ch. 443, Wis. Stats., having knowledge or reason to believe or suspect that an animal or bird has a disease of zoonotic importance or having such a disease has died shall report the same to the commissioner. Such report shall be made to the commissioner within 24 hours either by telephone or by deposit at the commissioner's office in a form required by the commissioner. The report shall include the disease and the place where the animal or bird is kept or located, and the name, address and telephone number of the owner or keeper, and other information as required.
