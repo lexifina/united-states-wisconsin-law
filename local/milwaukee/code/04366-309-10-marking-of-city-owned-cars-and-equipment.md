@@ -1,0 +1,5 @@
+# 309-10. Marking of City-owned Cars and Equipment.
+
+All automotive and other equipment belonging to the city under the control of the department of public works operations division except those automobiles designated by the director of the division and used by the common council, the mayor’s office, the city attorney’s office, the office of the commissioner of public works, the department of city development, the health department, the department of neighborhood services (one car), the director of the operations division, the commissioner of health, the city engineer and the city treasurer (one car), shall be prominently marked on each side thereof, with the words "CITY OF MILWAUKEE", and an identifying number on the rear with the letters "DPW", and the same number on the front with the number only. In lieu thereof, similarly designated automobiles used by the harbor commission may bear its "PORT OF MILWAUKEE" insignia and the identifying number of the operations division.
+
+-141- 12/15/2020
