@@ -1,0 +1,3 @@
+# 4. FOOTINGS AND FOUNDATIONS.
+
+Footings and foundations as regulated in chs. SPS 361 and 362, Wis. Adm. Code, shall be provided for all private garages, except that private garages of Type IIB, VA or VB construction may be provided with a continuous floating slab of reinforced concrete not less than 4 inches in thickness. Reinforcement shall be a minimum of number of 10 (6X6) inch wire mesh or fiber reinforced concrete. The slab shall be provided with a thickened edge all around, 12 inches wide and 8 inches below the top of the slab. The thickened edge shall have 2 continuous #4 horizontal reinforcement bars placed in the lower third of the thickened edge. Exterior wall curbs shall not be less than 8 inches above the adjoining grade.
