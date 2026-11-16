@@ -1,0 +1,3 @@
+# 8. CHANGE IN PLAN OF OPERATION.
+
+If, after the license has been granted or issued, the licensee wishes to substantially deviate from the plan of operation as submitted with the original application, the licensee shall file a written request with the city clerk which states the nature of the change. No change shall take place until the request has been approved by the common council. The common council's approval shall be given only if it determines, in the manner set forth in sub. 5-e-2, that the change is compatible with the normal activity of the neighborhood in which the premises is located.
