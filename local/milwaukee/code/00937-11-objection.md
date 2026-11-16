@@ -1,0 +1,3 @@
+# 11. OBJECTION.
+
+An objection to issuance of a license shall be based on the factors set forth in s. 85-2.7-4. If the local common council member, chief of police or commissioner recommends against an application, no permit shall be issued unless the applicant requests, in writing, an appeal before the licensing committee. An appeal shall be requested no more than 10 working days after the date on which the applicant was notified of the recommendation of the common council member, chief or commissioner. An appeal shall be forwarded by the city clerk to the licensing committee for its recommendation as to whether a permit should be granted. The procedure for considering an appeal shall be as provided in s. 85-2.7.
