@@ -1,0 +1,5 @@
+# 1. DEFINITIONS. In this section:
+
+a. "Person" means any natural person, individual, corporation, unincorporated association, proprietorship, firm, partnership, joint venture, joint stock association, or other entity or business organization.
+
+b. "Conversion therapy" means any practices or treatments offered or rendered to consumers for a fee, including psychological counseling, that seeks to change a person's sexual orientation or gender identity, including efforts to change behaviors or gender expressions or to eliminate or reduce sexual or romantic attractions or feelings toward individuals of the same gender. "Conversion therapy" does not include counseling that provides assistance to a person undergoing gender transition, or counseling that provides acceptance, support, and understanding of a person or facilitates a person's coping, social support, and identity exploration and development, including sexual-orientation-neutral interventions to prevent or address unlawful conduct or unsafe sexual practices, as long as such counseling does not seek to change an individual's sexual orientation or gender identity.
