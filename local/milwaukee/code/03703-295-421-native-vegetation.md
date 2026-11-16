@@ -1,0 +1,3 @@
+# 295-421. Native Vegetation.
+
+All land development or redevelopment activities shall preserve, to the maximum extent possible, grasses, forbs, trees, shrubs, wildflowers and aquatic plants that are native to Wisconsin, as well as any oldfield successions of native and non-native plants. This shall not include preservation of Canada thistle, leafy spurge, field bindweed or any other weed that the commissioner of health, his or her designated representative within the health department, or any other city official to whom the commissioner’s functions or duties have been delegated pursuant to a memorandum of understanding determines to be noxious.
