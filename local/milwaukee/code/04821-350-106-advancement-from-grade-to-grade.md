@@ -1,0 +1,3 @@
+# 350-106. Advancement from Grade to Grade.
+
+An increase above the maximum salary rate of an existing grade of position shall not be made except in case of increased duties or responsibilities which actually involve a change of position. Whenever the common council shall have advanced an office or employment in the classified service to a higher grade than theretofore existed and increased the salary thereof, no payment of such advanced salary shall be made to the officer or employee filling position until such time as certification has been made to the higher grade, in accordance with the city civil service act and rules.
