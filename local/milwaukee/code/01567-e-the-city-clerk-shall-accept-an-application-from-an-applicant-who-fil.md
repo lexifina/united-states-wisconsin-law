@@ -1,0 +1,8 @@
+# e. The city clerk shall accept an application from an applicant who files the application after the filing deadline established by the city clerk, provided the applicant affirms the applicant's understanding that, if a written objection is received as provided in par. f, it may not be possible to conduct a hearing before the date for which the license is sought due to the late filing of the application.
+
+f-1. The city clerk shall issue the license unless a written objection regarding the licensee or the location has been filed with the city clerk. The objection may be filed by any interested person. If a written objection is filed, the application shall be forwarded to the licensing committee for its recommendation to the common council.
+f-2-a. The appropriateness of the location and site for which the license is sought and whether the event for which the license is sought will create undesirable neighborhood problems.
+f-2-b. The hours during which the event would be operated on the site and the likely effect of the event on the surrounding area.
+f-2-c. Whether previous licenses granted to the same applicant or to other applicants for the same site have resulted in neighborhood problems including, but not limited to, complaints of loud music, noise, litter, disorderly assemblages, loitering or public urination.
+f-2-d. Whether the applicant has been charged or convicted of any felony, misdemeanor, municipal offense or other offense, the circumstances of which substantially relate to the activity for which the license is sought.
+f-2-e. Any other factors which reasonably relate to the public health, safety and welfare.
