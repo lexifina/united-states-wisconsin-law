@@ -1,0 +1,3 @@
+# 78-51. Disposal of Dead Animals and Condemned Meat Products.
+
+The commissioner of public works shall collect and dispose of all dead animals reported or found within the city, any fish, poultry or meat products which may be condemned by and ordered removed by the commissioner, and dead fish harvested by the harbor commission. Such collection and disposal may be provided by representatives of the commissioner of public works, or the commissioner of public works may cause the collection and disposal by private contractor. All collection and disposal shall be undertaken within 12 hours of notice and in a safe and sanitary manner satisfactory to the commissioner.
