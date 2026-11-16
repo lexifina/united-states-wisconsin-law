@@ -1,0 +1,6 @@
+# 113-19. North Broadway Pedestrian Mall.
+
+1. In accordance with s. 66.0905, Wis. Stats., a pedestrian mall is established in an area previously used for vehicular thoroughfare in North Broadway between East Erie Street and East Menomonee Street. The designated area shall be limited to pedestrian users and to emergency, public works maintenance and utility transportation vehicles.
+
+2. The area and location to be included in the pedestrian mall established under this section is specifically described as follows: Commencing at the intersection of the south line of East Menomonee Street and west line of North Broadway; thence southerly, along the west line of North Broadway to its point of intersection with the northeasterly line of East Erie Street; thence southeasterly, along the extension of the northeasterly line of East Erie Street to its point of intersection with the southwesterly extension of the present
+northwesterly line of North Young Street; thence northeasterly, along said extension of North Young Street, to its point of intersection with the east line of North Broadway; thence northerly, along said east line, to the point of intersection of said east line and the south line of East Menomonee Street; thence westerly, to the point of commencement. A map of the pedestrian mall area described in this subsection is on file with the city clerk
