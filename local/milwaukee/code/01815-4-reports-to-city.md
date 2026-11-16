@@ -1,0 +1,3 @@
+# 4. REPORTS TO CITY.
+
+The access manager shall provide a report to the city clerk, at least annually, indicating achievements in educational and community-based programming and services and compliance with the requirements of the access management agreement. Quarterly statements of revenues and expenditures shall be submitted to the city clerk within 45 days of the end of each calendar quarter, and an annually audited financial statement shall be submitted to the city clerk within 120 days of the end of the year. The access manager shall also provide such other reports and records as may be requested by the city clerk.
