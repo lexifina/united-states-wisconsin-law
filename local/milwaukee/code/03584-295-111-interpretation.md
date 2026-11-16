@@ -1,0 +1,3 @@
+# 295-111. Interpretation.
+
+In their interpretation and application, the provisions of this chapter shall be held to be the minimum requirements adopted for the promotion of the public health, safety and general welfare. It is not the intent of this chapter to interfere with, abrogate or annul any easements, covenants or other agreements between parties, or to impair or interfere with any existing provision of law or ordinance or any rules, regulations or permits previously adopted or issued or which shall be adopted or issued pursuant to law relating to the use of structures or premises. However, where this chapter imposes a greater restriction upon the use of land, the provisions of this chapter shall control.
