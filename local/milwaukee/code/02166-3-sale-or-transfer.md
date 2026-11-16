@@ -1,0 +1,3 @@
+# 3. SALE OR TRANSFER.
+
+No person shall, for the purpose of violating or aiding another to violate this section, possess, buy, sell, transfer possession or receive possession of any toxic glue. No person shall sell or transfer possession of any toxic glue to any person under 18 years of age, provided, however, that one tube or container of toxic glue may be sold or transferred to a child under 18 years of age immediately in conjunction with the sale or transfer of a model kit, if the kit requires approximately such quantity of the glue for assembly of the model, and provided, further, that nothing herein contained shall be applicable to the transfer of a tube or other container of such glue from a parent to his child or from a legal guardian to his ward.
