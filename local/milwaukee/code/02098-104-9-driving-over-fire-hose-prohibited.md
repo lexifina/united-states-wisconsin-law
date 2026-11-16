@@ -1,0 +1,3 @@
+# 104-9. Driving Over Fire Hose Prohibited.
+
+If any wagon, car, street railway car, or other vehicle be driven over the hose belonging to the fire department of the city of Milwaukee, laid in the streets at the occurrence of any fire in the city, or at any alarm of fire, the driver or owner or drivers of such vehicle shall be subject to prosecution, and upon conviction shall be fined in any sum not exceeding $25 for the first offense, and upon any subsequent conviction for the same offense shall be subject to a fine of not more than $50, in the discretion of the court, with the cost of prosecution.
