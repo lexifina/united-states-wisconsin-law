@@ -1,0 +1,3 @@
+# 5. EXTENSION.
+
+Whenever it shall appear to the city service commission or the fire and police commission that good cause exists for granting extensions of time to employees of the city to obtain residences within 15 miles of the jurisdictional boundaries of the city, or if it shall appear to the city service commission or the fire and police commission that a new or prospective employee of the city would require a reasonable period of time in order to establish a residence within the prescribed distance from the city so as to meet the requirements of this section, the city service commission or the fire and police commission may allow such employee a period of not to exceed 6 months in which to satisfy the requirements of this section.
