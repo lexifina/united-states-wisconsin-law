@@ -1,0 +1,3 @@
+# a. Procedure for Renewal.
+
+Applications for renewal shall be made to the city clerk. The clerk shall refer the application to the chief of police for review. If the chief indicates that the applicant still meets the licensing qualifications, the city clerk shall issue the license unless a written objection has been filed with the city clerk at least 45 days prior to the date on which the license expires. Any interested person may file the objection. If a written objection is filed, or if a determination is made that the applicant no longer meets the licensing qualifications, the application shall be forwarded to the licensing committee for its recommendation to the common council.
