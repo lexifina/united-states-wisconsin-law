@@ -1,0 +1,3 @@
+# 304-19. Witness Fees Paid to City Employees.
+
+Any and all witness fees due or paid to any official or employee of the city of Milwaukee for attendance or testifying in any action or proceeding where the information or knowledge testified to or sought to be elicited has been acquired by said official or employee in the performance of his or her official duty or employment, and when such official or employee receives wages or salary from the city of Milwaukee for the time spent in such attendance shall be immediately paid over by such official or employee to the city treasurer. All such witness fees received by the city treasurer shall be credited to the general city fund. The provisions of this section shall not apply to any member or employee of the police department.
