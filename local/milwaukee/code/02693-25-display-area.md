@@ -1,0 +1,3 @@
+# 25. DISPLAY AREA
+
+means the entire area of any sign within a single continuous perimeter enclosing the extreme limits of the facing and in no case passing through or between any adjacent elements of same. Such perimeter shall not include any structural elements outside the limits of the facing unless said elements form an integral part of the display. The display area shall be measured in square feet by the smallest rectilinear polygon, with a maximum of 8 sides, that describes a portion of the sign which encloses all lettering, wording design or symbols together with any internally or externally illuminated background, provided such background is designed as an integral part of the sign.
