@@ -1,0 +1,5 @@
+# 115-6. Register of Permits.
+
+1. The commissioner shall prepare and keep a general register of permits issued, numbered chronologically showing date of issuance, name of person to whom issued, location of the public way or public place to be excavated or disturbed, time in which the work is to be completed, amount paid for issuing permit, deposit receipt number of amount deposited for restoring the public way or public place and reason for excavation, and such other and further items as will enable anyone to obtain a complete history of each permit from its issue to its termination. The copies of the permits kept by the commissioner shall constitute the general register.
+
+2. A separate ledger record shall be kept for each permittee whose permit requires a deposit, showing date received, amount deposited, permit number and purpose of deposit. This ledger shall also show the final disposition of each deposit, i.e., invoice number and amount paid for required restoration (by city forces or otherwise) and amount refunded to permittee, if any.
