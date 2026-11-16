@@ -1,0 +1,3 @@
+# 4. FILING OF A NOTICE OF APPEAL.
+
+Anyone who is served an order under sub. 2 shall, within 20 days of service or, if service is by publication, within 30 days, file a notice of appeal to the standards and appeals commission for an administrative stay of the commissioner’s order to raze and remove the building and restore the site to a dust-free and erosion-free condition pursuant to s. 200-17-3-h or forever be barred. The filing of a notice of appeal shall stay the order until the hearing date. The hearing shall be held within 20 days and shall be given preference. The administrative remedies provided in this subsection are exclusive remedies.
