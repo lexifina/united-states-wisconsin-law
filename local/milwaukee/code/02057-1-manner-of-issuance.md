@@ -1,0 +1,3 @@
+# 1. MANNER OF ISSUANCE.
+
+The city clerk shall provide license stickers without fee or charge to be used as evidence of bicycle registration with the city. License stickers may be made available to the public at locations that include city libraries, the department of public works, police district stations, bicycle dealers, public schools and other locations and businesses convenient to the public, and shall be offered together with instructions about placement of the license sticker on the upper portion of the down or seat tube of the bicycle facing forward. Persons wishing to register bicycles shall also be provided with copies of city bicycle regulations or advised that the regulations in this chapter are available on the city website.
