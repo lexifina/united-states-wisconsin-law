@@ -1,0 +1,3 @@
+# 225-21. Inspection and Enforcement.
+
+Within 3 days after the commissioner of health issues a permit for the construction or alteration of an individual sewage disposal system, he or she shall transmit to the commissioner of neighborhood services a copy of the permit. The commissioner of neighborhood services, or an authorized representative, shall make such inspections as necessary to assure that every individual sewage system is constructed, installed or altered in accordance with the requirements set forth in the permit, and the commissioner of neighborhood services may prosecute any person who violates the terms of a valid permit issued by the commissioner of health.
