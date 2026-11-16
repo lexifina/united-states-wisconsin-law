@@ -1,0 +1,3 @@
+# 295-119. Severability.
+
+If any section, subsection, paragraph or other portion of this chapter, or any provision adopted by reference, is for any reason held to be invalid or unconstitutional by any court of competent jurisdiction, such decision shall not affect the validity or constitutionality of the remaining portions of this chapter. If any section, subsection, paragraph or other portion of this chapter, or any provision adopted by reference, is adjudged invalid or unconstitutional as applied to a particular property, use, building or other structure, the application of such portion of this chapter to other property, uses or structures shall not be affected.
