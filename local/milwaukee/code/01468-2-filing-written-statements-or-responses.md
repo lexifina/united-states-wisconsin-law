@@ -1,0 +1,3 @@
+# 2. FILING WRITTEN STATEMENTS OR RESPONSES.
+
+Following a recommendation by the committee that the license or permit not be renewed, or that the license or permit be revoked or suspended, the applicant may submit a written statement including objections, exceptions and arguments of law and fact. When the proceedings have been commenced upon the complaint or objection of an interested party who has appeared and offered evidence, the complainant or objector may also submit a written statement in response. Written statements shall be filed with the city clerk before the close of business on a day that is at least 3 working days prior to the date set for hearing by the common council.
