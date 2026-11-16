@@ -1,0 +1,8 @@
+# 2. EXISTING DISTRICTS.
+
+a. The commissioner of city development shall prepare, for each tax incremental district that is within one year of fully recovering its project costs, an amendment to the district's project plan to include, in the "statement of the kind, number, location of all proposed public works or improvements" and the "detailed list of estimated project costs" required by s. 66.1105(4)(f), Wis. Stats., all street-paving projects anticipated to occur within the district or within one-half mile of the district's boundaries within the next 6 years, as identified by the city's most recent 6-year local street-paving program, subject to the guidelines set forth in sub. 3. The commissioner shall consult with the department of public works in identifying all street-paving projects to be included in the project plan.
+b. No project plan amendment shall be required under this subsection if any of the following is true:
+b-1. An extension of the expenditure period for the district is prohibited under state law.
+b-2. The district is a developer-funded tax incremental district in which a developer funds project costs up front and the city repays the developer over time using actual tax incremental revenue received.
+b-3. The common council has approved a resolution permitting the district to donate excess revenues to one or more underperforming recipient tax incremental districts to insure that the indebtedness of those districts may be retired within the districts' statutory lives.
+c. No provision of this subsection shall be interpreted as prohibiting the commissioner from preparing a project plan amendment, for the purpose specified in par. a, more than one year prior to the anticipated closing-out of a tax incremental district.
