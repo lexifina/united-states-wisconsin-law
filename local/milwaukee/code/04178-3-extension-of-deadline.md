@@ -1,0 +1,3 @@
+# 3. EXTENSION OF DEADLINE.
+
+On its own motion or at the request of any individual who is required to file a statement of economic interests, the board may extend the time for filing or waive any filing requirement if the board determines that the literal application of the filing requirements of this section would work an unreasonable hardship on that individual or that the extension of the time for filing or waiver is in the public interest. The board shall set forth in writing as a matter of public record its reason for the extension or waiver. Extensions and waivers shall not be granted to candidates for public office.
