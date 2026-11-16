@@ -1,0 +1,3 @@
+# 1. RESIDENCY REQUIRED.
+
+Every law enforcement, fire and emergency employe shall establish and maintain his or her actual residence within 15 miles of the jurisdictional boundaries of the city of Milwaukee. Any such employe who does not reside within the prescribed distance from the city shall be ineligible for employment by the city, and he or she shall be separated from service under this section and the applicable rules of the city service commission or the fire and police commission. These commissions shall be vested with the responsibility for the administration, interpretation and enforcement of the residency requirement, including the designation of emergency personnel.
