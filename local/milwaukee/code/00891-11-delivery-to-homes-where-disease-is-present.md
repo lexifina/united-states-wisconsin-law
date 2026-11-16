@@ -1,0 +1,3 @@
+# 11. DELIVERY TO HOMES WHERE DISEASE IS PRESENT.
+
+When water is delivered to families in which there exists any contagious or infectious disease, the person making such delivery shall not enter the house or quarters in which such contagious or infectious disease exists. In making such deliveries the water to be delivered shall be poured into vessels furnished by the occupant of the house or quarters, or the containers may be left at the house or quarters provided they are kept in such house or quarters until the quarantine has been lifted and the containers have been sterilized under the direction of the department of health.
