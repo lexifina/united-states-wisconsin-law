@@ -1,0 +1,3 @@
+# 80-8. Notice to Abate Nuisance.
+
+It shall be the duty of the commissioner to give notice in writing to the person, firm or corporation owning, occupying, in charge or control of any premises or vehicle wherein a public nuisance shall be, to forthwith abate and remove the same; and any premises or conditions so described in ss. 80-6 to 80-7 which shall be so maintained or permitted to exist for a period of 2 hours after reasonable notice in writing, signed by the commissioner, shall have been given to the person, firm or corporation owning, occupying, in charge or control of the same, are declared to be public nuisances which shall be forthwith abated.
