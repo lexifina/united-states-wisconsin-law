@@ -30,4 +30,4 @@ The author of a commit is the law that made the change, with an e-mail address t
 
 ## Limits
 
-470 of the 470 chapters listed in the statutes' table of contents (capture of 30 October 2026) are included. The session laws (Wisconsin Acts) and administrative rules are not included. There is no history before the dates above.
+470 of the 470 chapters listed in the statutes' table of contents (capture of 30 October 2026) are included. Since 2026-11-30 it also holds the session laws (Wisconsin Acts, `session-laws/`), the Administrative Code (`administrative-code/`) and the Administrative Register (`register/`). There is no history before the dates above.
