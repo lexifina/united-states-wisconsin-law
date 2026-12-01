@@ -1,0 +1,17 @@
+{
+  "corpus": "us/wisconsin/acts",
+  "path": "united-states/wisconsin/acts",
+  "name": "Wisconsin law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "Wisconsin law",
+  "language": "en",
+  "code": "US-WI",
+  "coverage": "17,326 dated versions of 35,668 files from 1914-12-21 to 2026-12-01: constitution 190 files; code 18,637 files; session laws 4,978 files, 1995-2026; administrative code 785 files; register 4,622 files, 1995-2026; court rules 34 files; city codes (2 cities) 6,422 files",
+  "history": "in-force",
+  "history_from": "1914-12-21",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Wisconsin Legislative Reference Bureau (docs.legis.wisconsin.gov)",
+  "future_branch": "future",
+  "record_note": "Publisher: Wisconsin Legislative Reference Bureau (docs.legis.wisconsin.gov). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. 4,407 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
